@@ -68,7 +68,7 @@ ebirdregioninfo <- function(loc, format = "full", key = NULL, ...) {
   if (tt$status_code == 403 & is.raw(content(tt))) {
     stop_for_status(tt, task = "connect to eBird API. Invalid token")
   }
-  if (tt$status_code == 410) {
+  if (tt$status_code == 410 || is.raw(content(tt))) { # API Returning code 200 for invalid hotspots
     stop(paste("No such hotspot:", loc))
   }
   stop_for_status(tt)
