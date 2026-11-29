@@ -54,7 +54,7 @@ ebirdregioninfo("L196159")
 }
 }
 \references{
-\url{http://ebird.org/}
+\url{https://ebird.org/}
 }
 \author{
 Sebastian Pardo \email{sebpardo@gmail.com},

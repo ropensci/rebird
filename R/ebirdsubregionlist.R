@@ -22,7 +22,7 @@
 #' ebirdsubregionlist("subnational2", "US-NY")
 #' }
 #' @author David Bradnum \email{dbradnum@@gmail.com}
-#' @references \url{http://ebird.org/}
+#' @references \url{https://ebird.org/}
 ebirdsubregionlist <- function(regionType = c("country", "subnational1", "subnational2"),
                                parentRegionCode, key = NULL, ...) {
   regionType <- match.arg(regionType)

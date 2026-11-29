@@ -67,7 +67,7 @@
 #' }
 #' @author Andy Teucher \email{andy.teucher@@gmail.com},
 #'    Sebastian Pardo \email{sebpardo@@gmail.com}
-#' @references \url{http://ebird.org/}
+#' @references \url{https://ebird.org/}
 
 ebirdfreq <- function(loctype, loc, startyear = 1900, 
                       endyear = format(Sys.Date(), "%Y"),
@@ -93,7 +93,7 @@ ebirdfreq <- function(loctype, loc, startyear = 1900,
   args <- list(r = loc, bmo = startmonth, emo = endmonth, byr = startyear, 
                eyr = endyear, personal = "false", fmt = "tsv")
 
-  url <- "http://ebird.org/ebird/barchartData"
+  url <- "https://ebird.org/ebird/barchartData"
   url_full <- modify_url(url, query = args)
   message(url_full)
   .Defunct(

@@ -53,7 +53,7 @@
 #' @return "exoticCategory":  If applicable, exotic species category. This column will be provided
 #'    if there are exotics or introduced species in the query. Return values are "N" for naturalized,
 #'    "P" for provisional, "X" for escapee, and NA for native. For more information see
-#'    \url{support.ebird.org/en/support/solutions/articles/48001218430}.
+#'    \Rl{https://support.ebird.org/en/support/solutions/articles/48001218430}.
 #' @return "subnational2Code": county code (returned if simple=FALSE)
 #' @return "subnational2Name": county name (returned if simple=FALSE)
 #' @return "subnational1Code": state/province ISO code (returned if simple=FALSE)
@@ -77,7 +77,7 @@
 #' }
 #' @author Rafael Maia \email{rm72@@zips.uakron.edu},
 #'    Sebastian Pardo \email{sebpardo@@gmail.com}
-#' @references \url{http://ebird.org/}
+#' @references \url{https://ebird.org/}
 
 ebirdnotable <-  function(lat = NULL, lng = NULL, dist = NULL, locID = NULL, region = NULL, 
   back = NULL, max = NULL, provisional = FALSE, hotspot = FALSE, 

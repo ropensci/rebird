@@ -40,7 +40,7 @@
 #' }
 #' @author Sebastian Pardo \email{sebpardo@@gmail.com},
 #'    David Bradnum \email{dbradnum@@gmail.com}
-#' @references \url{http://ebird.org/}
+#' @references \url{https://ebird.org/}
 
 ebirdhotspotlist <- function(regionCode = NULL, lat = NULL, lng = NULL, dist = NULL, back = NULL,
                              sleep = 0, key = NULL, ...) {

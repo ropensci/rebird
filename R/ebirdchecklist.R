@@ -35,7 +35,7 @@
 #' @return "exoticCategory":  If applicable, exotic species category. This column will be provided
 #'    if there are exotics or introduced species in the query. Return values are "N" for naturalized,
 #'    "P" for provisional, "X" for escapee, and NA for native. For more information see
-#'    \url{support.ebird.org/en/support/solutions/articles/48001218430}.
+#'    \Rl{https://support.ebird.org/en/support/solutions/articles/48001218430}.
 #' @return "obsComments" observation comments for each taxon
 #' @return "photoCounts" number of photos for each taxon
 #' @return "audioCounts" number of audio files for each taxon
@@ -47,7 +47,7 @@
 #' @examples \dontrun{
 #' ebirdchecklist("S121423354")
 #' }
-#' @references \url{http://ebird.org/}
+#' @references \url{https://ebird.org/}
 ebirdchecklist <- function(subId, sleep = 0, key = NULL, other = FALSE, ...) {
 
   url <- paste0(ebase(), "product/checklist/view/", subId)
