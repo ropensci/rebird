@@ -19,7 +19,7 @@
 #'     or a subset of sighting fields. The default is simple.
 #' @param provisional Should flagged records that have not been reviewed
 #'    be included? 
-#' @param limitToHotspots Should results be limited to sightings at birding hotspots?
+#' @param limitToHotspots Currently disabled. Should results be limited to sightings at birding hotspots?
 #'    The default is FALSE.
 #' @param sleep Time (in seconds) before function sends API call. The defaults is
 #'    zero. Set this to a higher number if you are using this function in a loop with
@@ -92,7 +92,7 @@ ebirdhistorical <-  function(loc, date, sortKey = 'mrec', categories = 'all',
   if(categories != 'all') {
     args$cat=categories
   }
-  if (limitToHotspots) args$hotspot <- 'true'
+  # if (limitToHotspots) args$hotspot <- 'true'
 
   ebird_GET(url, args, key = key, ...)
 }
