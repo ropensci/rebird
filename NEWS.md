@@ -1,5 +1,6 @@
 # rebird 1.3.9006
 
+- `ebirdregion()` no longer adds a trailing slash to the request URL when `species` is `NULL`, which caused 404 errors (#147).
 - Added `ebirdtaxonomyversion()` which retrieves data on available taxonomy versions.
 The version is added as an attribute to `rebird::tax` (#131).
 - Added `ebirdchecklist()`, which lets you view individual checklists (thanks @RichardLitt and @Rafnuss, #108).

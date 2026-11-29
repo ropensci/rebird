@@ -13,3 +13,17 @@ vcr::use_cassette("ebirdregion", {
     expect_gte(ncol(ebirdregion(loc = 'L109339', species = 'amecro', simple = FALSE)), 26)
   })
 })
+
+test_that("ebirdregion URL has no trailing slash when species is NULL", {
+  urls <- character()
+  local_mocked_bindings(ebird_GET = function(url, ...) {
+    urls <<- c(urls, url)
+    NULL
+  })
+  ebirdregion(loc = 'US-ME', back = 7)
+  ebirdregion(loc = 'US-ME', species = 'btbwar')
+  expect_equal(urls, c(
+    paste0(ebase(), "data/obs/US-ME/recent"),
+    paste0(ebase(), "data/obs/US-ME/recent/btbwar")
+  ))
+})
