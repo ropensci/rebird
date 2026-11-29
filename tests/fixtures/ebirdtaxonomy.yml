@@ -1,7 +1,7 @@
 http_interactions:
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/taxonomy/ebird?fmt=json&cat=domestic&species=btbwar%2Cmallar2%2Cgragoo1
+    uri: https://api.ebird.org/v2/ref/taxonomy/ebird?fmt=json&cat=domestic&species=btbwar%2Cmallar2%2Cgragoo1
     body:
       encoding: ''
       string: ''
@@ -40,7 +40,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/taxonomy/versions?fmt=json
+    uri: https://api.ebird.org/v2/ref/taxonomy/versions?fmt=json
     body:
       encoding: ''
       string: ''
@@ -75,7 +75,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/taxonomy/ebird?fmt=json&cat=spuh%2Cslash&species=passer1%2Cbird1%2Camewoo%2Cy00335
+    uri: https://api.ebird.org/v2/ref/taxonomy/ebird?fmt=json&cat=spuh%2Cslash&species=passer1%2Cbird1%2Camewoo%2Cy00335
     body:
       encoding: ''
       string: ''
@@ -113,7 +113,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/taxonomy/versions?fmt=json
+    uri: https://api.ebird.org/v2/ref/taxonomy/versions?fmt=json
     body:
       encoding: ''
       string: ''
@@ -148,7 +148,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/taxonomy/ebird?fmt=json&species=rewbla
+    uri: https://api.ebird.org/v2/ref/taxonomy/ebird?fmt=json&species=rewbla
     body:
       encoding: ''
       string: ''
@@ -184,7 +184,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/taxonomy/versions?fmt=json
+    uri: https://api.ebird.org/v2/ref/taxonomy/versions?fmt=json
     body:
       encoding: ''
       string: ''
@@ -219,7 +219,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/taxonomy/versions?fmt=json
+    uri: https://api.ebird.org/v2/ref/taxonomy/versions?fmt=json
     body:
       encoding: ''
       string: ''
@@ -254,7 +254,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/taxonomy/ebird?fmt=json
+    uri: https://api.ebird.org/v2/ref/taxonomy/ebird?fmt=json
     body:
       encoding: ''
       string: ''
@@ -29018,7 +29018,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/taxonomy/versions?fmt=json
+    uri: https://api.ebird.org/v2/ref/taxonomy/versions?fmt=json
     body:
       encoding: ''
       string: ''
@@ -29053,7 +29053,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/taxonomy/versions?fmt=json
+    uri: https://api.ebird.org/v2/ref/taxonomy/versions?fmt=json
     body:
       encoding: ''
       string: ''

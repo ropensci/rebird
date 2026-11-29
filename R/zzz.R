@@ -11,7 +11,7 @@
 
 ebird_compact <- function(x) Filter(Negate(is.null), x)
 
-ebase <- function() 'https://ebird.org/ws2.0/'
+ebase <- function() 'https://api.ebird.org/v2/'
 
 get_key <- function(key = NULL) {
   if (!is.null(key)) return(key)

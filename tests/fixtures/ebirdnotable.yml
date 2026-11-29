@@ -1,7 +1,7 @@
 http_interactions:
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/data/obs/geo/recent/notable?maxResults=2&lat=42&lng=-70&dist=50
+    uri: https://api.ebird.org/v2/data/obs/geo/recent/notable?maxResults=2&lat=42&lng=-70&dist=50
     body:
       encoding: ''
       string: ''
@@ -42,7 +42,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/data/obs/US-OH/recent/notable?maxResults=2&includeProvisional=true&hotspot=true&detail=full
+    uri: https://api.ebird.org/v2/data/obs/US-OH/recent/notable?maxResults=2&includeProvisional=true&hotspot=true&detail=full
     body:
       encoding: ''
       string: ''
@@ -84,7 +84,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/data/obs/geo/recent/notable?back=30&maxResults=2&lat=42&lng=-70
+    uri: https://api.ebird.org/v2/data/obs/geo/recent/notable?back=30&maxResults=2&lat=42&lng=-70
     body:
       encoding: ''
       string: ''
@@ -125,7 +125,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/data/obs/US-OH/recent/notable?maxResults=2&r=US-OH%2CUS-OH%2CUS-OH%2CUS-OH%2CUS-OH%2CUS-OH%2CUS-OH%2CUS-OH%2CUS-OH%2CUS-OH
+    uri: https://api.ebird.org/v2/data/obs/US-OH/recent/notable?maxResults=2&r=US-OH%2CUS-OH%2CUS-OH%2CUS-OH%2CUS-OH%2CUS-OH%2CUS-OH%2CUS-OH%2CUS-OH%2CUS-OH
     body:
       encoding: ''
       string: ''
@@ -165,7 +165,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/data/obs/geo/recent/notable?maxResults=2&lat=42&lng=-70
+    uri: https://api.ebird.org/v2/data/obs/geo/recent/notable?maxResults=2&lat=42&lng=-70
     body:
       encoding: ''
       string: ''

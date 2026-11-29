@@ -1,7 +1,7 @@
 http_interactions:
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/region/list/country/world
+    uri: https://api.ebird.org/v2/ref/region/list/country/world
     body:
       encoding: ''
       string: ''
@@ -84,7 +84,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/region/info/BZ?regionNameFormat=full
+    uri: https://api.ebird.org/v2/ref/region/info/BZ?regionNameFormat=full
     body:
       encoding: ''
       string: ''
@@ -121,7 +121,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/region/list/subnational1/BZ
+    uri: https://api.ebird.org/v2/ref/region/list/subnational1/BZ
     body:
       encoding: ''
       string: ''
@@ -159,7 +159,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/region/info/US-RI?regionNameFormat=full
+    uri: https://api.ebird.org/v2/ref/region/info/US-RI?regionNameFormat=full
     body:
       encoding: ''
       string: ''
@@ -198,7 +198,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/region/list/subnational2/US-RI
+    uri: https://api.ebird.org/v2/ref/region/list/subnational2/US-RI
     body:
       encoding: ''
       string: ''
@@ -235,7 +235,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/region/info/foo?regionNameFormat=full
+    uri: https://api.ebird.org/v2/ref/region/info/foo?regionNameFormat=full
     body:
       encoding: ''
       string: ''
@@ -273,7 +273,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/region/info/US-RI-005?regionNameFormat=full
+    uri: https://api.ebird.org/v2/ref/region/info/US-RI-005?regionNameFormat=full
     body:
       encoding: ''
       string: ''
