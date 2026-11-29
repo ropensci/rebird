@@ -1,7 +1,7 @@
 http_interactions:
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/product/checklist/view/S117450946
+    uri: https://api.ebird.org/v2/product/checklist/view/S117450946
     body:
       encoding: ''
       string: ''
@@ -45,7 +45,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/product/checklist/view/S89475689
+    uri: https://api.ebird.org/v2/product/checklist/view/S89475689
     body:
       encoding: ''
       string: ''
@@ -84,7 +84,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/product/checklist/view/invalid_id
+    uri: https://api.ebird.org/v2/product/checklist/view/invalid_id
     body:
       encoding: ''
       string: ''
