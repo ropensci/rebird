@@ -6,7 +6,7 @@ Description: A programmatic client for the eBird database
     observations by geographic location (latitude, longitude), eBird 
     hotspots, location identifiers, by notable sightings, by region, and by 
     taxonomic name.
-Depends: R (>= 2.10)
+Depends: R (>= 3.5)
 License: MIT + file LICENSE
 Authors@R: c(
     person("Rafael", "Maia", role = "aut", email = "rm72@zips.uakron.edu"),

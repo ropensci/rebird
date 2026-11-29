@@ -9,7 +9,8 @@ The version is added as an attribute to `rebird::tax` (#131).
 - API tests now use `vcr`, which saves "cassettes" of the tests which can be played
 in CI when running tests during CI, instead of storing an API key and having to run
 tests remotely with every PR (thanks @slager).
-- Updated `rebird`'s internal taxonomy after 2023 taxonomic update.
+- Updated `rebird`'s internal taxonomy after the 2026 taxonomic update (#146).
+Package now requires R >= 3.5 because of the data serialization format.
 
 # rebird 1.3.0
 
