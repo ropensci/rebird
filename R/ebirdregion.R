@@ -63,7 +63,9 @@ ebirdregion <-  function(loc, species = NULL, back = NULL, max = NULL,
   sleep = 0, key = NULL, ...)
 {
   Sys.sleep(sleep)
-  url <- paste0(ebase(), 'data/obs/', loc, '/recent/', species)
+  # A trailing slash (when species is NULL) gives a 404 from the API (#147)
+  url <- paste0(ebase(), 'data/obs/', loc, '/recent',
+                if (!is.null(species)) paste0('/', species))
 
   if (!is.null(back)) back <- round(back)
 
