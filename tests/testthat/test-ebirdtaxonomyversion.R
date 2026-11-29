@@ -1,3 +1,5 @@
+skip_if_not_installed("vcr")
+
 vcr::use_cassette("ebirdtaxonomyversion", {
   test_that("ebirdtaxonomyversion works correctly", {
     versions <- ebirdtaxonomyversion()

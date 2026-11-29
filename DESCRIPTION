@@ -33,9 +33,9 @@ Imports:
 Suggests:
     knitr,
     rmarkdown,
-    testthat,
+    testthat (>= 3.0.0),
     covr,
-    vcr (>= 0.6.0),
+    vcr (>= 2.0.0),
     withr
 X-schema.org-applicationCategory: Data Access
 X-schema.org-keywords: birds, birding, ebird, database, data, biology, observations, sightings, ornithology

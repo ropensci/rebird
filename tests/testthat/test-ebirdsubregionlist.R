@@ -1,3 +1,5 @@
+skip_if_not_installed("vcr")
+
 vcr::use_cassette("ebirdsubregionlist", {
   test_that("ebirdsubregionlist works correctly", {
 

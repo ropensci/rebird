@@ -1,3 +1,5 @@
+skip_if_not_installed("vcr")
+
 vcr::use_cassette("ebirdhotspotlist", {
   test_that("ebirdhotspotlist works correctly", {
     common_tests <- function(i){

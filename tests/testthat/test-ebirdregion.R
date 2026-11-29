@@ -1,3 +1,5 @@
+skip_if_not_installed("vcr")
+
 vcr::use_cassette("ebirdregion", {
   test_that("ebirdregion works correctly", {
     out <- ebirdregion(loc = 'US', species = 'btbwar', back = 14.75, max = 2)

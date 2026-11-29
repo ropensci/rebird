@@ -1,3 +1,5 @@
+skip_if_not_installed("vcr")
+
 vcr::use_cassette("ebirdchecklistfeed", {
   
   test_that("ebirdchecklistfeed succeeds reproducibly", {

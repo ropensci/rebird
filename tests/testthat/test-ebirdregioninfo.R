@@ -1,3 +1,5 @@
+skip_if_not_installed("vcr")
+
 vcr::use_cassette("ebirdregioninfo", {
   test_that("ebirdregioninfo works correctly", {
 

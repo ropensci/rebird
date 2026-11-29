@@ -1,3 +1,5 @@
+skip_if_not_installed("vcr")
+
 vcr::use_cassette("ebirdhistorical", {
   test_that("ebirdhistorical works correctly", {
     out <- ebirdhistorical(loc = 'US-VA-003', date = '2017-03-19', max = 2)
