@@ -1,7 +1,7 @@
 http_interactions:
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/data/obs/US-VA-003/historic/2017/03/19?rank=mrec&maxResults=2&detail=simple&includeProvisional=FALSE
+    uri: https://api.ebird.org/v2/data/obs/US-VA-003/historic/2017/03/19?rank=mrec&maxResults=2&detail=simple&includeProvisional=FALSE
     body:
       encoding: ''
       string: ''
@@ -42,7 +42,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/data/obs/US-VA-003/historic/2017/03/19?rank=mrec&maxResults=2&detail=simple&includeProvisional=FALSE
+    uri: https://api.ebird.org/v2/data/obs/US-VA-003/historic/2017/03/19?rank=mrec&maxResults=2&detail=simple&includeProvisional=FALSE
     body:
       encoding: ''
       string: ''
@@ -83,7 +83,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/data/obs/US-VA-003/historic/2017/03/19?rank=create&maxResults=2&detail=simple&includeProvisional=FALSE
+    uri: https://api.ebird.org/v2/data/obs/US-VA-003/historic/2017/03/19?rank=create&maxResults=2&detail=simple&includeProvisional=FALSE
     body:
       encoding: ''
       string: ''
@@ -124,7 +124,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/data/obs/US-VA-003/historic/2017/03/19?rank=mrec&maxResults=2&detail=simple&includeProvisional=FALSE
+    uri: https://api.ebird.org/v2/data/obs/US-VA-003/historic/2017/03/19?rank=mrec&maxResults=2&detail=simple&includeProvisional=FALSE
     body:
       encoding: ''
       string: ''
@@ -165,7 +165,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/data/obs/US-VA/historic/2017/03/19?rank=mrec&maxResults=10000&detail=simple&includeProvisional=FALSE&cat=hybrid
+    uri: https://api.ebird.org/v2/data/obs/US-VA/historic/2017/03/19?rank=mrec&maxResults=10000&detail=simple&includeProvisional=FALSE&cat=hybrid
     body:
       encoding: ''
       string: ''
@@ -206,7 +206,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/data/obs/US-VA-003/historic/2017/03/19?rank=mrec&maxResults=2&detail=simple&includeProvisional=FALSE
+    uri: https://api.ebird.org/v2/data/obs/US-VA-003/historic/2017/03/19?rank=mrec&maxResults=2&detail=simple&includeProvisional=FALSE
     body:
       encoding: ''
       string: ''
@@ -247,7 +247,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/data/obs/US-VA-003/historic/2017/03/19?rank=mrec&maxResults=2&detail=simple&includeProvisional=FALSE
+    uri: https://api.ebird.org/v2/data/obs/US-VA-003/historic/2017/03/19?rank=mrec&maxResults=2&detail=simple&includeProvisional=FALSE
     body:
       encoding: ''
       string: ''
@@ -288,7 +288,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/data/obs/US-VA-003/historic/2017/03/19?rank=mrec&maxResults=2&detail=full&includeProvisional=FALSE
+    uri: https://api.ebird.org/v2/data/obs/US-VA-003/historic/2017/03/19?rank=mrec&maxResults=2&detail=full&includeProvisional=FALSE
     body:
       encoding: ''
       string: ''
@@ -331,7 +331,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/data/obs/US-VA-003/historic/2017/03/19?rank=mrec&maxResults=2&detail=simple&includeProvisional=FALSE&hotspot=true
+    uri: https://api.ebird.org/v2/data/obs/US-VA-003/historic/2017/03/19?rank=mrec&maxResults=2&detail=simple&includeProvisional=FALSE&hotspot=true
     body:
       encoding: ''
       string: ''

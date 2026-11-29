@@ -1,7 +1,7 @@
 http_interactions:
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/region/info/VA?regionNameFormat=full
+    uri: https://api.ebird.org/v2/ref/region/info/VA?regionNameFormat=full
     body:
       encoding: ''
       string: ''
@@ -39,7 +39,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/hotspot/VA?fmt=json
+    uri: https://api.ebird.org/v2/ref/hotspot/VA?fmt=json
     body:
       encoding: ''
       string: ''
@@ -80,7 +80,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/hotspot/geo?lat=37.7&lng=-123.01&fmt=json&dist=1
+    uri: https://api.ebird.org/v2/ref/hotspot/geo?lat=37.7&lng=-123.01&fmt=json&dist=1
     body:
       encoding: ''
       string: ''
@@ -119,7 +119,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/region/info/VA?regionNameFormat=full
+    uri: https://api.ebird.org/v2/ref/region/info/VA?regionNameFormat=full
     body:
       encoding: ''
       string: ''
@@ -157,7 +157,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/hotspot/VA?fmt=json&back=30
+    uri: https://api.ebird.org/v2/ref/hotspot/VA?fmt=json&back=30
     body:
       encoding: ''
       string: ''
@@ -198,7 +198,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/hotspot/geo?lat=0&lng=0&fmt=json&dist=500
+    uri: https://api.ebird.org/v2/ref/hotspot/geo?lat=0&lng=0&fmt=json&dist=500
     body:
       encoding: ''
       string: ''
@@ -234,7 +234,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/region/info/foobar?regionNameFormat=full
+    uri: https://api.ebird.org/v2/ref/region/info/foobar?regionNameFormat=full
     body:
       encoding: ''
       string: ''
@@ -272,7 +272,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/region/info/CA-NS-HA?regionNameFormat=full
+    uri: https://api.ebird.org/v2/ref/region/info/CA-NS-HA?regionNameFormat=full
     body:
       encoding: ''
       string: ''
@@ -310,7 +310,7 @@ http_interactions:
   recorded_with: vcr/1.2.2, webmockr/0.9.0
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/hotspot/geo?lat=51.5&lng=0&fmt=json&dist=-1
+    uri: https://api.ebird.org/v2/ref/hotspot/geo?lat=51.5&lng=0&fmt=json&dist=-1
     body:
       encoding: ''
       string: ''

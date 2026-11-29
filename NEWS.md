@@ -1,5 +1,6 @@
 # rebird 1.3.9006
 
+- API requests now use `https://api.ebird.org/v2/` instead of `https://ebird.org/ws2.0/`, avoiding SSL certificate errors on some systems (#148).
 - Added `ebirdtaxonomyversion()` which retrieves data on available taxonomy versions.
 The version is added as an attribute to `rebird::tax` (#131).
 - Added `ebirdchecklist()`, which lets you view individual checklists (thanks @RichardLitt and @Rafnuss, #108).

@@ -1,7 +1,7 @@
 http_interactions:
 - request:
     method: get
-    uri: https://ebird.org/ws2.0/ref/taxonomy/versions?fmt=json
+    uri: https://api.ebird.org/v2/ref/taxonomy/versions?fmt=json
     body:
       encoding: ''
       string: ''
