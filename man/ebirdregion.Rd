@@ -94,6 +94,11 @@ A data.frame containing the collected information:
 "locationPrivate": TRUE if location is not a birding hotspot
 
 "subId": submission ID
+
+"exoticCategory":  If applicable, exotic species category. This column will be provided
+   if there are exotics or introduced species in the query. Return values are "N" for naturalized,
+   "P" for provisional, "X" for escapee, and NA for native. For more information see
+   \url{support.ebird.org/en/support/solutions/articles/48001218430}.
 }
 \description{
 Returns the most recent sighting information reported in a given region or hotspot.
