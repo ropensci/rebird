@@ -25,7 +25,6 @@ importFrom(dplyr,
   bind_cols,
   bind_rows,
   left_join,
-  tbl_df,
   tibble
 )
 importFrom(httr,

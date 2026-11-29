@@ -54,7 +54,7 @@
 #' @importFrom utils read.delim
 #' @importFrom stats reshape
 #' @importFrom dplyr left_join
-#' @importFrom dplyr tbl_df
+#' @importFrom dplyr as_tibble
 #' @importFrom httr GET
 #' @importFrom httr stop_for_status
 #' @importFrom httr modify_url
@@ -109,8 +109,8 @@ ebirdfreq <- function(loctype, loc, startyear = 1900,
   ret <- GET(url, query = args, ...)
   stop_for_status(ret)
   asChar <- readBin(ret$content, "character")
-  freq <- tbl_df(read.delim(text = asChar, skip = 12, 
-                            stringsAsFactors = FALSE)[,-50])
+  freq <- as_tibble(read.delim(text = asChar, skip = 12, 
+                               stringsAsFactors = FALSE)[,-50])
   
   if (loctype == "hotspots" && all(is.na(freq[, -1]))) {
     warning("No observations returned, check hotspot code")
@@ -128,6 +128,6 @@ ebirdfreq <- function(loctype, loc, startyear = 1900,
     ss <- data.frame(sampleSize = unlist(freq[1, -1]))
     ss$monthQt <- rownames(ss)
     freq_long <- left_join(freq_long, ss, by = "monthQt")
-    tbl_df(freq_long)
+    as_tibble(freq_long)
   } # nocov end
 }
