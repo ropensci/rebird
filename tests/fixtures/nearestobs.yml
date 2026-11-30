@@ -1,121 +1,89 @@
 http_interactions:
 - request:
-    method: get
+    method: GET
     uri: https://api.ebird.org/v2/data/obs/geo/recent/cangoo?lat=42.46&lng=-76.5&back=30&maxResults=2
-    body:
-      encoding: ''
-      string: ''
-    headers:
-      Accept: application/json, text/xml, application/xml, */*
-      X-eBirdApiToken: <<<redacted>>>
   response:
-    status:
-      status_code: 200
-      category: Success
-      reason: OK
-      message: 'Success: (200) OK'
+    status: 200
     headers:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
-      content-length: '333'
       content-type: application/json;charset=utf-8
-      date: Thu, 14 Mar 2024 05:04:22 GMT
+      date: Sun, 29 Nov 2026 23:03:57 GMT
       expires: '0'
       pragma: no-cache
-      server: Apache
+      ratelimit: '"policy";r=450,"burst";r=23'
+      ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
       - Accept-Encoding
-      - Accept-Encoding,Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+      - Origin
+      - Access-Control-Request-Method
+      - Access-Control-Request-Headers
       x-content-type-options: nosniff
       x-frame-options: DENY
-      x-xss-protection: 1; mode=block
+      x-xss-protection: '0'
     body:
-      encoding: ''
-      file: no
       string: '[{"speciesCode":"cangoo","comName":"Canada Goose","sciName":"Branta
-        canadensis","locId":"L109054","locName":"Goetchius Wetland Preserve (FLLT)--Flat
-        Iron","obsDt":"2024-03-13 19:07","howMany":5,"lat":42.3860243,"lng":-76.3019298,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S164745235"},{"speciesCode":"cangoo","comName":"Canada
-        Goose","sciName":"Branta canadensis","locId":"L693939","locName":"Mount Pleasant,
-        east hill","obsDt":"2024-03-13 18:24","howMany":1,"lat":42.4591964,"lng":-76.3726723,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S164738361"}]'
-  recorded_at: 2024-03-14 05:08:23 GMT
-  recorded_with: vcr/1.2.2, webmockr/0.9.0
+        canadensis","locId":"L2319934","locName":"North Spencer Marsh, Michigan Hollow
+        Lake (restricted access)","obsDt":"2026-11-29 12:43","howMany":1,"lat":42.263578,"lng":-76.503767,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414041578"},{"speciesCode":"cangoo","comName":"Canada
+        Goose","sciName":"Branta canadensis","locId":"L99381","locName":"Stewart Park","obsDt":"2026-11-29
+        12:37","howMany":35,"lat":42.460791,"lng":-76.5068525,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414047318"}]'
+  recorded_at: 2026-11-29 23:04:00
 - request:
-    method: get
+    method: GET
     uri: https://api.ebird.org/v2/data/obs/geo/recent/cangoo?lat=42.46&lng=-76.5&maxResults=2&includeProvisional=true&hotspot=true
-    body:
-      encoding: ''
-      string: ''
-    headers:
-      Accept: application/json, text/xml, application/xml, */*
-      X-eBirdApiToken: <<<redacted>>>
   response:
-    status:
-      status_code: 200
-      category: Success
-      reason: OK
-      message: 'Success: (200) OK'
+    status: 200
     headers:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
-      content-length: '333'
       content-type: application/json;charset=utf-8
-      date: Thu, 14 Mar 2024 05:04:22 GMT
+      date: Sun, 29 Nov 2026 23:03:57 GMT
       expires: '0'
       pragma: no-cache
-      server: Apache
+      ratelimit: '"policy";r=449,"burst";r=23'
+      ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
       - Accept-Encoding
-      - Accept-Encoding,Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+      - Origin
+      - Access-Control-Request-Method
+      - Access-Control-Request-Headers
       x-content-type-options: nosniff
       x-frame-options: DENY
-      x-xss-protection: 1; mode=block
+      x-xss-protection: '0'
     body:
-      encoding: ''
-      file: no
       string: '[{"speciesCode":"cangoo","comName":"Canada Goose","sciName":"Branta
-        canadensis","locId":"L109054","locName":"Goetchius Wetland Preserve (FLLT)--Flat
-        Iron","obsDt":"2024-03-13 19:07","howMany":5,"lat":42.3860243,"lng":-76.3019298,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S164745235"},{"speciesCode":"cangoo","comName":"Canada
-        Goose","sciName":"Branta canadensis","locId":"L693939","locName":"Mount Pleasant,
-        east hill","obsDt":"2024-03-13 18:24","howMany":1,"lat":42.4591964,"lng":-76.3726723,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S164738361"}]'
-  recorded_at: 2024-03-14 05:08:23 GMT
-  recorded_with: vcr/1.2.2, webmockr/0.9.0
+        canadensis","locId":"L2319934","locName":"North Spencer Marsh, Michigan Hollow
+        Lake (restricted access)","obsDt":"2026-11-29 12:43","howMany":1,"lat":42.263578,"lng":-76.503767,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414041578"},{"speciesCode":"cangoo","comName":"Canada
+        Goose","sciName":"Branta canadensis","locId":"L99381","locName":"Stewart Park","obsDt":"2026-11-29
+        12:37","howMany":35,"lat":42.460791,"lng":-76.5068525,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414047318"}]'
+  recorded_at: 2026-11-29 23:04:01
 - request:
-    method: get
+    method: GET
     uri: https://api.ebird.org/v2/data/obs/geo/recent/asf?lat=42&lng=-76
-    body:
-      encoding: ''
-      string: ''
-    headers:
-      Accept: application/json, text/xml, application/xml, */*
-      X-eBirdApiToken: <<<redacted>>>
   response:
-    status:
-      status_code: 400
-      category: Client error
-      reason: Bad Request
-      message: 'Client error: (400) Bad Request'
+    status: 400
     headers:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
-      content-length: '134'
       content-type: application/json
-      date: Thu, 14 Mar 2024 05:04:22 GMT
+      date: Sun, 29 Nov 2026 23:03:57 GMT
       expires: '0'
       pragma: no-cache
-      server: Apache
+      ratelimit: '"policy";r=448,"burst";r=24'
+      ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
       - Accept-Encoding
-      - Accept-Encoding,Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+      - Origin
+      - Access-Control-Request-Method
+      - Access-Control-Request-Headers
       x-content-type-options: nosniff
       x-frame-options: DENY
-      x-xss-protection: 1; mode=block
+      x-xss-protection: '0'
     body:
-      encoding: ''
-      file: no
       string: '{"errors":[{"status":"400 BAD_REQUEST","code":"error.data.unknown_species","title":"Field
         sci of rawDataCmd: Unknown species: asf"}]}'
-  recorded_at: 2024-03-14 05:08:23 GMT
-  recorded_with: vcr/1.2.2, webmockr/0.9.0
+  recorded_at: 2026-11-29 23:04:01
+recorded_with: VCR-vcr/2.1.0

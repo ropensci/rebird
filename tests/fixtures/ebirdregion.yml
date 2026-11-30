@@ -1,167 +1,126 @@
 http_interactions:
 - request:
-    method: get
+    method: GET
     uri: https://api.ebird.org/v2/data/obs/US/recent/btbwar?back=15&maxResults=2
-    body:
-      encoding: ''
-      string: ''
-    headers:
-      Accept: application/json, text/xml, application/xml, */*
-      X-eBirdApiToken: <<<redacted>>>
   response:
-    status:
-      status_code: 200
-      category: Success
-      reason: OK
-      message: 'Success: (200) OK'
+    status: 200
     headers:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
-      content-length: '336'
       content-type: application/json;charset=utf-8
-      date: Wed, 06 Mar 2024 06:57:32 GMT
+      date: Sun, 29 Nov 2026 23:03:43 GMT
       expires: '0'
       pragma: no-cache
-      server: Apache
+      ratelimit: '"policy";r=475,"burst";r=23'
+      ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
       - Accept-Encoding
-      - Accept-Encoding,Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+      - Origin
+      - Access-Control-Request-Method
+      - Access-Control-Request-Headers
       x-content-type-options: nosniff
       x-frame-options: DENY
-      x-xss-protection: 1; mode=block
+      x-xss-protection: '0'
     body:
-      encoding: ''
-      file: no
       string: '[{"speciesCode":"btbwar","comName":"Black-throated Blue Warbler","sciName":"Setophaga
-        caerulescens","locId":"L10770376","locName":"Castle birds Palm Coast US-FL
-        29.58826, -81.19314","obsDt":"2024-03-03 14:09","howMany":1,"lat":29.588261,"lng":-81.193141,"obsValid":true,"obsReviewed":true,"locationPrivate":true,"subId":"S163617084"},{"speciesCode":"btbwar","comName":"Black-throated
-        Blue Warbler","sciName":"Setophaga caerulescens","locId":"L26784732","locName":"House
-        (26.015, -80.178)","obsDt":"2024-03-02 11:36","howMany":1,"lat":26.0148493,"lng":-80.1782751,"obsValid":true,"obsReviewed":false,"locationPrivate":true,"subId":"S163452021"}]'
-  recorded_at: 2024-03-06 07:01:01 GMT
-  recorded_with: vcr/1.2.2, webmockr/0.9.0
+        caerulescens","locId":"L1133945","locName":"Laurelhurst Park","obsDt":"2026-11-28
+        12:27","howMany":1,"lat":45.5210223,"lng":-122.6255322,"obsValid":true,"obsReviewed":true,"locationPrivate":false,"subId":"S413810918"},{"speciesCode":"btbwar","comName":"Black-throated
+        Blue Warbler","sciName":"Setophaga caerulescens","locId":"L80118094","locName":"Blue
+        warbler","obsDt":"2026-11-28 10:18","howMany":1,"lat":45.522059,"lng":-122.628289,"obsValid":true,"obsReviewed":true,"locationPrivate":true,"subId":"S413766496"}]'
+  recorded_at: 2026-11-29 23:03:47
 - request:
-    method: get
-    uri: https://api.ebird.org/v2/data/obs/US-OH/recent/?maxResults=3&includeProvisional=true&hotspot=true
-    body:
-      encoding: ''
-      string: ''
-    headers:
-      Accept: application/json, text/xml, application/xml, */*
-      X-eBirdApiToken: <<<redacted>>>
+    method: GET
+    uri: https://api.ebird.org/v2/data/obs/US-OH/recent?maxResults=3&includeProvisional=true&hotspot=true
   response:
-    status:
-      status_code: 200
-      category: Success
-      reason: OK
-      message: 'Success: (200) OK'
+    status: 200
     headers:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
-      content-length: '420'
       content-type: application/json;charset=utf-8
-      date: Wed, 06 Mar 2024 06:57:33 GMT
+      date: Sun, 29 Nov 2026 23:03:44 GMT
       expires: '0'
       pragma: no-cache
-      server: Apache
+      ratelimit: '"policy";r=474,"burst";r=23'
+      ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
       - Accept-Encoding
-      - Accept-Encoding,Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+      - Origin
+      - Access-Control-Request-Method
+      - Access-Control-Request-Headers
       x-content-type-options: nosniff
       x-frame-options: DENY
-      x-xss-protection: 1; mode=block
+      x-xss-protection: '0'
     body:
-      encoding: ''
-      file: no
-      string: '[{"speciesCode":"brdowl","comName":"Barred Owl","sciName":"Strix varia","locId":"L280336","locName":"Penitentiary
-        Glen Reservation","obsDt":"2024-03-05 20:00","howMany":1,"lat":41.6113006,"lng":-81.3315868,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S163844662"},{"speciesCode":"sheowl","comName":"Short-eared
-        Owl","sciName":"Asio flammeus","locId":"L3720251","locName":"Wecht Rd. (view
-        from roadside only)","obsDt":"2024-03-05 19:14","howMany":1,"lat":40.7848308,"lng":-81.6728783,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S163842142"},{"speciesCode":"amewoo","comName":"American
-        Woodcock","sciName":"Scolopax minor","locId":"L778903","locName":"Oakwoods
-        Nature Preserve","obsDt":"2024-03-05 19:00","howMany":2,"lat":41.0213713,"lng":-83.6894703,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S163849388"}]'
-  recorded_at: 2024-03-06 07:01:01 GMT
-  recorded_with: vcr/1.2.2, webmockr/0.9.0
+      string: '[{"speciesCode":"amwpel","comName":"American White Pelican","sciName":"Pelecanus
+        erythrorhynchos","locId":"L23665463","locName":"Eden Park--Overlook Pond","obsDt":"2026-11-29
+        13:01","howMany":10,"lat":39.1177335,"lng":-84.487285,"obsValid":false,"obsReviewed":false,"locationPrivate":false,"subId":"S414045907"},{"speciesCode":"rufhum","comName":"Rufous
+        Hummingbird","sciName":"Selasphorus rufus","locId":"L5887033","locName":"stakeout
+        Rufous Hummingbird (2026) and Black-bellied Whistling-Duck (2017), 1971 Centerville
+        Rd. Shreve","obsDt":"2026-11-29 12:53","howMany":1,"lat":40.668591,"lng":-81.9741,"obsValid":false,"obsReviewed":false,"locationPrivate":false,"subId":"S414046661"},{"speciesCode":"amekes","comName":"American
+        Kestrel","sciName":"Falco sparverius","locId":"L281721","locName":"Killbuck
+        Marsh Wildlife Area--Cemetery Rd.","obsDt":"2026-11-29 12:50","howMany":1,"lat":40.7011092,"lng":-82.0050111,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414043725"}]'
+  recorded_at: 2026-11-29 23:03:47
 - request:
-    method: get
-    uri: https://api.ebird.org/v2/data/obs/US-OR-029/recent/?maxResults=3
-    body:
-      encoding: ''
-      string: ''
-    headers:
-      Accept: application/json, text/xml, application/xml, */*
-      X-eBirdApiToken: <<<redacted>>>
+    method: GET
+    uri: https://api.ebird.org/v2/data/obs/US-OR-029/recent?maxResults=3
   response:
-    status:
-      status_code: 200
-      category: Success
-      reason: OK
-      message: 'Success: (200) OK'
+    status: 200
     headers:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
-      content-length: '305'
       content-type: application/json;charset=utf-8
-      date: Wed, 06 Mar 2024 06:57:35 GMT
+      date: Sun, 29 Nov 2026 23:03:44 GMT
       expires: '0'
       pragma: no-cache
-      server: Apache
+      ratelimit: '"policy";r=473,"burst";r=23'
+      ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
       - Accept-Encoding
-      - Accept-Encoding,Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+      - Origin
+      - Access-Control-Request-Method
+      - Access-Control-Request-Headers
       x-content-type-options: nosniff
       x-frame-options: DENY
-      x-xss-protection: 1; mode=block
+      x-xss-protection: '0'
     body:
-      encoding: ''
-      file: no
-      string: '[{"speciesCode":"cangoo","comName":"Canada Goose","sciName":"Branta
-        canadensis","locId":"L4445455","locName":"Agate Home","obsDt":"2024-03-05
-        14:20","howMany":2,"lat":42.46904,"lng":-122.85268,"obsValid":true,"obsReviewed":false,"locationPrivate":true,"subId":"S163833024"},{"speciesCode":"comrav","comName":"Common
-        Raven","sciName":"Corvus corax","locId":"L4445455","locName":"Agate Home","obsDt":"2024-03-05
-        14:20","howMany":2,"lat":42.46904,"lng":-122.85268,"obsValid":true,"obsReviewed":false,"locationPrivate":true,"subId":"S163833024"},{"speciesCode":"daejun","comName":"Dark-eyed
-        Junco","sciName":"Junco hyemalis","locId":"L4445455","locName":"Agate Home","obsDt":"2024-03-05
-        14:20","howMany":1,"lat":42.46904,"lng":-122.85268,"obsValid":true,"obsReviewed":false,"locationPrivate":true,"subId":"S163833024"}]'
-  recorded_at: 2024-03-06 07:01:01 GMT
-  recorded_with: vcr/1.2.2, webmockr/0.9.0
+      string: '[{"speciesCode":"belkin1","comName":"Belted Kingfisher","sciName":"Megaceryle
+        alcyon","locId":"L3837042","locName":"Hoover Ponds County Park","obsDt":"2026-11-29
+        09:24","howMany":1,"lat":42.4192547,"lng":-122.8180504,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414041366"},{"speciesCode":"amepip","comName":"American
+        Pipit","sciName":"Anthus rubescens","locId":"L3837042","locName":"Hoover Ponds
+        County Park","obsDt":"2026-11-29 09:24","howMany":2,"lat":42.4192547,"lng":-122.8180504,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414041366"},{"speciesCode":"calqua","comName":"California
+        Quail","sciName":"Callipepla californica","locId":"L3837042","locName":"Hoover
+        Ponds County Park","obsDt":"2026-11-29 09:24","howMany":30,"lat":42.4192547,"lng":-122.8180504,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414041366"}]'
+  recorded_at: 2026-11-29 23:03:48
 - request:
-    method: get
+    method: GET
     uri: https://api.ebird.org/v2/data/obs/L109339/recent/amecro?detail=full
-    body:
-      encoding: ''
-      string: ''
-    headers:
-      Accept: application/json, text/xml, application/xml, */*
-      X-eBirdApiToken: <<<redacted>>>
   response:
-    status:
-      status_code: 200
-      category: Success
-      reason: OK
-      message: 'Success: (200) OK'
+    status: 200
     headers:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
-      content-length: '435'
       content-type: application/json;charset=utf-8
-      date: Wed, 06 Mar 2024 06:57:35 GMT
+      date: Sun, 29 Nov 2026 23:03:44 GMT
       expires: '0'
       pragma: no-cache
-      server: Apache
+      ratelimit: '"policy";r=472,"burst";r=23'
+      ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
       - Accept-Encoding
-      - Accept-Encoding,Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+      - Origin
+      - Access-Control-Request-Method
+      - Access-Control-Request-Headers
       x-content-type-options: nosniff
       x-frame-options: DENY
-      x-xss-protection: 1; mode=block
+      x-xss-protection: '0'
     body:
-      encoding: ''
-      file: no
       string: '[{"speciesCode":"amecro","comName":"American Crow","sciName":"Corvus
-        brachyrhynchos","locId":"L109339","locName":"IRWD San Joaquin Marsh & Wildlife
-        Sanctuary, Irvine","obsDt":"2024-03-05 13:44","howMany":3,"lat":33.6637274,"lng":-117.8426814,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S163838266","subnational2Code":"US-CA-059","subnational2Name":"Orange","subnational1Code":"US-CA","subnational1Name":"California","countryCode":"US","countryName":"United
-        States","userDisplayName":"Julia Black","obsId":"OBS1971755573","checklistId":"CL25435","presenceNoted":false,"hasComments":false,"firstName":"Julia","lastName":"Black","hasRichMedia":false}]'
-  recorded_at: 2024-03-06 07:01:01 GMT
-  recorded_with: vcr/1.2.2, webmockr/0.9.0
+        brachyrhynchos","locId":"L2263572","locName":"San Joaquin Wildlife Sanctuary--Fledgling
+        Loop Trail","obsDt":"2026-11-29 11:07","lat":33.6609892,"lng":-117.8437141,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414097370","subnational2Code":"US-CA-059","subnational2Name":"Orange","subnational1Code":"US-CA","subnational1Name":"California","countryCode":"US","countryName":"United
+        States","userDisplayName":"Grayce Perry","obsId":"OBS5135426117","checklistId":"CL25435","presenceNoted":true,"hasComments":false,"firstName":"Grayce","lastName":"Perry","hasRichMedia":false}]'
+  recorded_at: 2026-11-29 23:03:48
+recorded_with: VCR-vcr/2.1.0
