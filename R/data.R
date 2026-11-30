@@ -18,10 +18,14 @@
 #'   \item{order}{Order scientific name}
 #'   \item{familyCode}{Family code}
 #'   \item{familyComName}{Family common name}
-#'   \item{familySciName}{Common name}
+#'   \item{familySciName}{Family scientific name}
 #'   \item{reportAs}{Report as taxon}
 #'   \item{extinct}{Extinct}
 #'   \item{extinctYear}{Extinction year}
 #' }
+#'
+#' The taxonomy version is stored in the \code{"version"} attribute
+#' (e.g. \code{attr(tax, "version")}), and can be compared with the latest
+#' version available from \code{\link{ebirdtaxonomyversion}}.
 #' @source <https://www.birds.cornell.edu/clementschecklist/download/>
 "tax"
