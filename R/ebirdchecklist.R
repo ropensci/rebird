@@ -124,11 +124,16 @@ ebirdchecklist <- function(subId, sleep = 0, key = NULL, other = FALSE, ...) {
   # join to get result df
   out_df <- sub_df
   if (! is.null(subAux_df) && other){
+    subAux_df$subId <- NULL
     out_df <- dplyr::bind_cols(out_df, subAux_df)
   }
   out_df <- dplyr::bind_cols(out_df, obs_df)
   if (! is.null(obsAux_df)){
-    out_df <- dplyr::bind_cols(out_df, obsAux_df)
+    obsAux_df2 <- obsAux_df[rep(1, length(col_is_df)), , drop = FALSE]
+    obsAux_df2[is.na(col_is_df) | !col_is_df, ] <- NA
+    
+    # obsAux only covers some observations, so match on obsId
+    out_df <- dplyr::bind_cols(out_df, obsAux_df2)
   }
   # remove some unneeded columns by default
   if (! other){
