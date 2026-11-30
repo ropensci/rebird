@@ -43,7 +43,7 @@ or a subset of sighting fields. The default is simple.}
 \item{provisional}{Should flagged records that have not been reviewed
 be included?}
 
-\item{limitToHotspots}{Should results be limited to sightings at birding hotspots?
+\item{limitToHotspots}{Currently disabled. Should results be limited to sightings at birding hotspots?
 The default is FALSE.}
 
 \item{sleep}{Time (in seconds) before function sends API call. The defaults is
