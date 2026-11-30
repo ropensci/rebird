@@ -93,6 +93,11 @@ ebirdhistorical <-  function(loc, date, sortKey = 'mrec', categories = 'all',
     args$cat=categories
   }
   # if (limitToHotspots) args$hotspot <- 'true'
+  if (limitToHotspots) {
+    warning("'limitToHotspots' is currently disabled because the eBird API ",
+            "returns no results when filtering by hotspot; returning all sightings.",
+            call. = FALSE)
+  }
 
   ebird_GET(url, args, key = key, ...)
 }
