@@ -50,7 +50,7 @@
 #' @return "exoticCategory":  If applicable, exotic species category. This column will be provided
 #'    if there are exotics or introduced species in the query. Return values are "N" for naturalized,
 #'    "P" for provisional, "X" for escapee, and NA for native. For more information see
-#'    \Rl{https://support.ebird.org/en/support/solutions/articles/48001218430}.
+#'    \url{https://support.ebird.org/en/support/solutions/articles/48001218430}.
 #' @export
 #' @examples \dontrun{
 #' ebirdgeo('amegfi', 42, -76) # American Goldfinch
