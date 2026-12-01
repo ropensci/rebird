@@ -24,9 +24,9 @@ knitr::opts_chunk$set(
 
 `rebird` is a package to interface with the eBird webservices.
 
-eBird is a real-time, online bird checklist program. For more information, visit their website: https://ebird.org/home
+eBird is a real-time, online bird checklist program. For more information, visit their website: <https://ebird.org/home>
 
-The API for the eBird webservices can be accessed here: https://documenter.getpostman.com/view/664302/S1ENwy59?version=latest
+The API for the eBird webservices can be accessed here: <https://documenter.getpostman.com/view/664302/S1ENwy59?version=latest>
 
 ## Install
 
@@ -82,9 +82,10 @@ The eBird taxonomy is internally stored in `rebird` and can be called using
 rebird::tax
 ```
 
-While the internal taxonomy is kept up to date with each package release, it could
-be outdated if a new taxonomy is made available before the package is updated.
-You can obtain the latest eBird taxonomy by
+While the internal taxonomy is kept up to date with each package  (current 
+version is `r attr(tax, "version")`), it could  be outdated if a new taxonomy
+is made available before the package is updated.
+You can obtain the latest eBird taxonomy by running
 
 ```{r taxonomy, eval=FALSE}
 new_tax <- ebirdtaxonomy()
