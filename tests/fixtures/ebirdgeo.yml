@@ -8,10 +8,10 @@ http_interactions:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
       content-type: application/json;charset=utf-8
-      date: Sun, 29 Nov 2026 23:03:34 GMT
+      date: Wed, 02 Dec 2026 03:03:49 GMT
       expires: '0'
       pragma: no-cache
-      ratelimit: '"policy";r=494,"burst";r=24'
+      ratelimit: '"policy";r=455,"burst";r=23'
       ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
@@ -24,10 +24,11 @@ http_interactions:
       x-xss-protection: '0'
     body:
       string: '[{"speciesCode":"amegfi","comName":"American Goldfinch","sciName":"Spinus
-        tristis","locId":"L99381","locName":"Stewart Park","obsDt":"2026-11-29 12:37","howMany":1,"lat":42.460791,"lng":-76.5068525,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414047318"},{"speciesCode":"amegfi","comName":"American
-        Goldfinch","sciName":"Spinus tristis","locId":"L80154381","locName":"Southwick
-        Rd overlook, Candor","obsDt":"2026-11-29 12:06","howMany":2,"lat":42.157041,"lng":-76.384674,"obsValid":true,"obsReviewed":false,"locationPrivate":true,"subId":"S414032366"}]'
-  recorded_at: 2026-11-29 23:03:38
+        tristis","locId":"L1379126","locName":"Sapsucker Woods--Lab Building Area","obsDt":"2026-12-01
+        14:39","howMany":5,"lat":42.4796874,"lng":-76.4509829,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414432739"},{"speciesCode":"amegfi","comName":"American
+        Goldfinch","sciName":"Spinus tristis","locId":"L583661","locName":"Lime Hollow--Nature
+        Center and area W of Gracie Rd.","obsDt":"2026-12-01 13:45","howMany":15,"lat":42.564713,"lng":-76.2541294,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414429672"}]'
+  recorded_at: 2026-12-02 03:03:53
 - request:
     method: GET
     uri: https://api.ebird.org/v2/data/obs/geo/recent?lat=42.45&lng=-76.5&back=30&maxResults=2&includeProvisional=true&hotspot=true
@@ -37,10 +38,10 @@ http_interactions:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
       content-type: application/json;charset=utf-8
-      date: Sun, 29 Nov 2026 23:03:35 GMT
+      date: Wed, 02 Dec 2026 03:03:49 GMT
       expires: '0'
       pragma: no-cache
-      ratelimit: '"policy";r=493,"burst";r=24'
+      ratelimit: '"policy";r=454,"burst";r=23'
       ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
@@ -52,11 +53,10 @@ http_interactions:
       x-frame-options: DENY
       x-xss-protection: '0'
     body:
-      string: '[{"speciesCode":"cangoo","comName":"Canada Goose","sciName":"Branta
-        canadensis","locId":"L2319934","locName":"North Spencer Marsh, Michigan Hollow
-        Lake (restricted access)","obsDt":"2026-11-29 12:43","howMany":1,"lat":42.263578,"lng":-76.503767,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414041578"},{"speciesCode":"ambduc","comName":"American
-        Black Duck","sciName":"Anas rubripes","locId":"L2319934","locName":"North
-        Spencer Marsh, Michigan Hollow Lake (restricted access)","obsDt":"2026-11-29
-        12:43","howMany":7,"lat":42.263578,"lng":-76.503767,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414041578"}]'
-  recorded_at: 2026-11-29 23:03:38
+      string: '[{"speciesCode":"rethaw","comName":"Red-tailed Hawk","sciName":"Buteo
+        jamaicensis","locId":"L5706286","locName":"East Lawn Cemetery","obsDt":"2026-12-01
+        16:27","howMany":1,"lat":42.438724,"lng":-76.468395,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414448379"},{"speciesCode":"cangoo","comName":"Canada
+        Goose","sciName":"Branta canadensis","locId":"L99381","locName":"Stewart Park","obsDt":"2026-12-01
+        15:37","howMany":25,"lat":42.460791,"lng":-76.5068525,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414451794"}]'
+  recorded_at: 2026-12-02 03:03:53
 recorded_with: VCR-vcr/2.1.0

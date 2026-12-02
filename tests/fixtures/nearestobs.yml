@@ -8,10 +8,10 @@ http_interactions:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
       content-type: application/json;charset=utf-8
-      date: Sun, 29 Nov 2026 23:03:57 GMT
+      date: Wed, 02 Dec 2026 03:04:14 GMT
       expires: '0'
       pragma: no-cache
-      ratelimit: '"policy";r=450,"burst";r=23'
+      ratelimit: '"policy";r=411,"burst";r=23'
       ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
@@ -24,11 +24,11 @@ http_interactions:
       x-xss-protection: '0'
     body:
       string: '[{"speciesCode":"cangoo","comName":"Canada Goose","sciName":"Branta
-        canadensis","locId":"L2319934","locName":"North Spencer Marsh, Michigan Hollow
-        Lake (restricted access)","obsDt":"2026-11-29 12:43","howMany":1,"lat":42.263578,"lng":-76.503767,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414041578"},{"speciesCode":"cangoo","comName":"Canada
-        Goose","sciName":"Branta canadensis","locId":"L99381","locName":"Stewart Park","obsDt":"2026-11-29
-        12:37","howMany":35,"lat":42.460791,"lng":-76.5068525,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414047318"}]'
-  recorded_at: 2026-11-29 23:04:00
+        canadensis","locId":"L5624068","locName":"n. Tareyton Dr (212 n. to park;
+        0.27km)","obsDt":"2026-12-01 16:38","howMany":2,"lat":42.4735224,"lng":-76.4598589,"obsValid":true,"obsReviewed":false,"locationPrivate":true,"subId":"S414458238"},{"speciesCode":"cangoo","comName":"Canada
+        Goose","sciName":"Branta canadensis","locId":"L1364967","locName":"SSW - n.
+        leg of West Trail (0.225km)","obsDt":"2026-12-01 16:25","howMany":1,"lat":42.4785915,"lng":-76.4558458,"obsValid":true,"obsReviewed":false,"locationPrivate":true,"subId":"S414458215"}]'
+  recorded_at: 2026-12-02 03:04:18
 - request:
     method: GET
     uri: https://api.ebird.org/v2/data/obs/geo/recent/cangoo?lat=42.46&lng=-76.5&maxResults=2&includeProvisional=true&hotspot=true
@@ -38,10 +38,10 @@ http_interactions:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
       content-type: application/json;charset=utf-8
-      date: Sun, 29 Nov 2026 23:03:57 GMT
+      date: Wed, 02 Dec 2026 03:04:14 GMT
       expires: '0'
       pragma: no-cache
-      ratelimit: '"policy";r=449,"burst";r=23'
+      ratelimit: '"policy";r=410,"burst";r=24'
       ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
@@ -54,11 +54,11 @@ http_interactions:
       x-xss-protection: '0'
     body:
       string: '[{"speciesCode":"cangoo","comName":"Canada Goose","sciName":"Branta
-        canadensis","locId":"L2319934","locName":"North Spencer Marsh, Michigan Hollow
-        Lake (restricted access)","obsDt":"2026-11-29 12:43","howMany":1,"lat":42.263578,"lng":-76.503767,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414041578"},{"speciesCode":"cangoo","comName":"Canada
-        Goose","sciName":"Branta canadensis","locId":"L99381","locName":"Stewart Park","obsDt":"2026-11-29
-        12:37","howMany":35,"lat":42.460791,"lng":-76.5068525,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414047318"}]'
-  recorded_at: 2026-11-29 23:04:01
+        canadensis","locId":"L99381","locName":"Stewart Park","obsDt":"2026-12-01
+        15:37","howMany":25,"lat":42.460791,"lng":-76.5068525,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414451794"},{"speciesCode":"cangoo","comName":"Canada
+        Goose","sciName":"Branta canadensis","locId":"L1379126","locName":"Sapsucker
+        Woods--Lab Building Area","obsDt":"2026-12-01 14:39","howMany":35,"lat":42.4796874,"lng":-76.4509829,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414432739"}]'
+  recorded_at: 2026-12-02 03:04:18
 - request:
     method: GET
     uri: https://api.ebird.org/v2/data/obs/geo/recent/asf?lat=42&lng=-76
@@ -68,10 +68,10 @@ http_interactions:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
       content-type: application/json
-      date: Sun, 29 Nov 2026 23:03:57 GMT
+      date: Wed, 02 Dec 2026 03:04:14 GMT
       expires: '0'
       pragma: no-cache
-      ratelimit: '"policy";r=448,"burst";r=24'
+      ratelimit: '"policy";r=410,"burst";r=24'
       ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
@@ -85,5 +85,5 @@ http_interactions:
     body:
       string: '{"errors":[{"status":"400 BAD_REQUEST","code":"error.data.unknown_species","title":"Field
         sci of rawDataCmd: Unknown species: asf"}]}'
-  recorded_at: 2026-11-29 23:04:01
+  recorded_at: 2026-12-02 03:04:18
 recorded_with: VCR-vcr/2.1.0

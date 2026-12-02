@@ -8,10 +8,10 @@ http_interactions:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
       content-type: application/json;charset=utf-8
-      date: Sun, 29 Nov 2026 23:03:44 GMT
+      date: Wed, 02 Dec 2026 03:04:01 GMT
       expires: '0'
       pragma: no-cache
-      ratelimit: '"policy";r=471,"burst";r=24'
+      ratelimit: '"policy";r=433,"burst";r=22'
       ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
@@ -25,7 +25,7 @@ http_interactions:
     body:
       string: '{"bounds":{"minX":-179.150558,"maxX":179.773408,"minY":18.909858,"maxY":71.390685},"result":"United
         States","code":"US","type":"country","longitude":0.31142499999999984,"latitude":45.1502715}'
-  recorded_at: 2026-11-29 23:03:48
+  recorded_at: 2026-12-02 03:04:06
 - request:
     method: GET
     uri: https://api.ebird.org/v2/ref/hotspot/info/L99381?regionNameFormat=full
@@ -35,10 +35,10 @@ http_interactions:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
       content-type: application/json
-      date: Sun, 29 Nov 2026 23:03:45 GMT
+      date: Wed, 02 Dec 2026 03:04:02 GMT
       expires: '0'
       pragma: no-cache
-      ratelimit: '"policy";r=470,"burst";r=23'
+      ratelimit: '"policy";r=432,"burst";r=21'
       ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
@@ -51,9 +51,10 @@ http_interactions:
       x-xss-protection: '0'
     body:
       string: '{"locId":"L99381","name":"Stewart Park","latitude":42.460791,"longitude":-76.5068525,"countryCode":"US","countryName":"United
-        States","subnational1Name":"New York","subnational1Code":"US-NY","subnational2Code":"US-NY-109","subnational2Name":"Tompkins","isHotspot":true,"hierarchicalName":"Stewart
-        Park, Tompkins, New York, US","locName":"Stewart Park","lat":42.460791,"lng":-76.5068525,"locID":"L99381"}'
-  recorded_at: 2026-11-29 23:03:48
+        States","subnational1Name":"New York","subnational1Code":"US-NY","subnational2Code":"US-NY-109","subnational2Name":"Tompkins","isHotspot":true,"locID":"L99381","locName":"Stewart
+        Park","lat":42.460791,"lng":-76.5068525,"hierarchicalName":"Stewart Park,
+        Tompkins, New York, US"}'
+  recorded_at: 2026-12-02 03:04:06
 - request:
     method: GET
     uri: https://api.ebird.org/v2/ref/region/info/foo?regionNameFormat=full
@@ -63,10 +64,10 @@ http_interactions:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
       content-type: application/json
-      date: Sun, 29 Nov 2026 23:03:45 GMT
+      date: Wed, 02 Dec 2026 03:04:02 GMT
       expires: '0'
       pragma: no-cache
-      ratelimit: '"policy";r=469,"burst";r=23'
+      ratelimit: '"policy";r=431,"burst";r=21'
       ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
@@ -80,7 +81,7 @@ http_interactions:
     body:
       string: '{"errors":[{"status":"500","code":"http.status.500","title":"Internal
         Server Error"}]}'
-  recorded_at: 2026-11-29 23:03:48
+  recorded_at: 2026-12-02 03:04:06
 - request:
     method: GET
     uri: https://api.ebird.org/v2/ref/region/info/CA-BC-ZZ?regionNameFormat=full
@@ -90,10 +91,10 @@ http_interactions:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
       content-type: application/json;charset=utf-8
-      date: Sun, 29 Nov 2026 23:03:45 GMT
+      date: Wed, 02 Dec 2026 03:04:02 GMT
       expires: '0'
       pragma: no-cache
-      ratelimit: '"policy";r=468,"burst";r=23'
+      ratelimit: '"policy";r=430,"burst";r=21'
       ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
@@ -107,7 +108,7 @@ http_interactions:
     body:
       string: '{"code":"CA-BC-ZZ","type":"subnational2","parent":{"result":"British
         Columbia, Canada","code":"CA-BC","type":"subnational1","parent":{"result":"Canada","code":"CA","type":"country","longitude":0.0,"latitude":0.0},"longitude":0.0,"latitude":0.0},"longitude":0.0,"latitude":0.0}'
-  recorded_at: 2026-11-29 23:03:49
+  recorded_at: 2026-12-02 03:04:06
 - request:
     method: GET
     uri: https://api.ebird.org/v2/ref/region/info/US?regionNameFormat=full
@@ -116,7 +117,7 @@ http_interactions:
     headers:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-length: '0'
-      date: Sun, 29 Nov 2026 23:03:45 GMT
+      date: Wed, 02 Dec 2026 03:04:02 GMT
       expires: '0'
       pragma: no-cache
       strict-transport-security: max-age=31536000 ; includeSubDomains
@@ -130,7 +131,7 @@ http_interactions:
       x-xss-protection: '0'
     body:
       raw_gzip: eJwBAAD//wAAAAE=
-  recorded_at: 2026-11-29 23:03:49
+  recorded_at: 2026-12-02 03:04:06
 - request:
     method: GET
     uri: https://api.ebird.org/v2/ref/hotspot/info/L00000?regionNameFormat=full
@@ -139,10 +140,10 @@ http_interactions:
     headers:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-length: '0'
-      date: Sun, 29 Nov 2026 23:03:45 GMT
+      date: Wed, 02 Dec 2026 03:04:02 GMT
       expires: '0'
       pragma: no-cache
-      ratelimit: '"policy";r=467,"burst";r=23'
+      ratelimit: '"policy";r=429,"burst";r=21'
       ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
@@ -155,5 +156,5 @@ http_interactions:
       x-xss-protection: '0'
     body:
       raw_gzip: eJwBAAD//wAAAAE=
-  recorded_at: 2026-11-29 23:03:49
+  recorded_at: 2026-12-02 03:04:06
 recorded_with: VCR-vcr/2.1.0

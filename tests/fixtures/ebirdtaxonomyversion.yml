@@ -8,10 +8,10 @@ http_interactions:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
       content-type: application/json;charset=utf-8
-      date: Sun, 29 Nov 2026 23:03:56 GMT
+      date: Wed, 02 Dec 2026 03:04:14 GMT
       expires: '0'
       pragma: no-cache
-      ratelimit: '"policy";r=451,"burst";r=24'
+      ratelimit: '"policy";r=412,"burst";r=24'
       ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
@@ -24,5 +24,5 @@ http_interactions:
       x-xss-protection: '0'
     body:
       string: '[{"authorityVer":2026.0,"latest":true},{"authorityVer":2025.0,"latest":false},{"authorityVer":2024.0,"latest":false},{"authorityVer":2023.0,"latest":false},{"authorityVer":2022.0,"latest":false},{"authorityVer":2021.01,"latest":false},{"authorityVer":2021.0,"latest":false},{"authorityVer":2019.03,"latest":false},{"authorityVer":2019.02,"latest":false},{"authorityVer":2019.01,"latest":false},{"authorityVer":2019.0,"latest":false},{"authorityVer":2018.02,"latest":false},{"authorityVer":2018.01,"latest":false},{"authorityVer":2018.0,"latest":false},{"authorityVer":2017.02,"latest":false},{"authorityVer":2017.01,"latest":false},{"authorityVer":2017.0,"latest":false},{"authorityVer":2016.0,"latest":false},{"authorityVer":2015.0,"latest":false},{"authorityVer":1.55,"latest":false},{"authorityVer":1.54,"latest":false},{"authorityVer":1.53,"latest":false},{"authorityVer":1.52,"latest":false},{"authorityVer":1.051,"latest":false},{"authorityVer":1.05,"latest":false},{"authorityVer":1.049,"latest":false},{"authorityVer":1.048,"latest":false},{"authorityVer":1.0,"latest":false},{"authorityVer":0.9,"latest":false}]'
-  recorded_at: 2026-11-29 23:04:00
+  recorded_at: 2026-12-02 03:04:18
 recorded_with: VCR-vcr/2.1.0

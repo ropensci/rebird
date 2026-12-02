@@ -8,10 +8,10 @@ http_interactions:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
       content-type: application/json;charset=utf-8
-      date: Sun, 29 Nov 2026 23:03:33 GMT
+      date: Wed, 02 Dec 2026 03:03:48 GMT
       expires: '0'
       pragma: no-cache
-      ratelimit: '"policy";r=498,"burst";r=23'
+      ratelimit: '"policy";r=460,"burst";r=23'
       ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
@@ -26,8 +26,36 @@ http_interactions:
       string: '{"projId":"EBIRD","subId":"S117450946","protocolId":"P21","locId":"L2906552","durationHrs":0.05,"allObsReported":true,"comments":"7
         passing cars","creationDt":"2022-08-23 15:18","lastEditedDt":"2022-08-23 15:18","obsDt":"2022-05-30
         06:55","obsTimeValid":true,"checklistId":"CL24321","numObservers":1,"subnational1Code":"US-WA","submissionMethodCode":"EBIRD_upload","deleteTrack":false,"userDisplayName":"Dave
-        Slager","numSpecies":5,"subAux":[{"subId":"S117450946","fieldName":"nocturnal","entryMethodCode":"ebird_nocturnal","auxCode":"0"}],"subAuxAi":[],"projectIds":[],"obs":[{"speciesCode":"hummin","howManyAtleast":1,"howManyAtmost":1,"present":false,"howManyStr":"1","obsId":"OBS1503894279"},{"speciesCode":"eursta","exoticCategory":"N","howManyAtleast":6,"howManyAtmost":6,"present":false,"howManyStr":"6","obsId":"OBS1503894277"},{"speciesCode":"amerob","howManyAtleast":2,"howManyAtmost":2,"present":false,"howManyStr":"2","obsId":"OBS1503894275"},{"speciesCode":"cedwax","howManyAtleast":2,"howManyAtmost":2,"present":false,"howManyStr":"2","obsId":"OBS1503894278"},{"speciesCode":"houspa","exoticCategory":"N","howManyAtleast":1,"howManyAtmost":1,"comments":"ON","present":false,"howManyStr":"1","obsId":"OBS1503894274","obsAux":[{"fieldName":"breeding_code","entryMethodCode":"ebird_breeding_code","auxCode":"ON","value":"ON"}]},{"speciesCode":"pswspa1","howManyAtleast":1,"howManyAtmost":1,"present":false,"howManyStr":"1","obsId":"OBS1503894276"}]}'
-  recorded_at: 2026-11-29 23:03:37
+        Slager","numSpecies":5,"subAux":[{"subId":"S117450946","fieldName":"nocturnal","entryMethodCode":"ebird_nocturnal","auxCode":"0"}],"subAuxAi":[],"projectIds":[],"obs":[{"speciesCode":"hummin","howManyAtleast":1,"howManyAtmost":1,"present":false,"obsId":"OBS1503894279","howManyStr":"1"},{"speciesCode":"eursta","exoticCategory":"N","howManyAtleast":6,"howManyAtmost":6,"present":false,"obsId":"OBS1503894277","howManyStr":"6"},{"speciesCode":"amerob","howManyAtleast":2,"howManyAtmost":2,"present":false,"obsId":"OBS1503894275","howManyStr":"2"},{"speciesCode":"cedwax","howManyAtleast":2,"howManyAtmost":2,"present":false,"obsId":"OBS1503894278","howManyStr":"2"},{"speciesCode":"houspa","exoticCategory":"N","howManyAtleast":1,"howManyAtmost":1,"comments":"ON","present":false,"obsId":"OBS1503894274","howManyStr":"1","obsAux":[{"fieldName":"breeding_code","entryMethodCode":"ebird_breeding_code","auxCode":"ON","value":"ON"}]},{"speciesCode":"pswspa1","howManyAtleast":1,"howManyAtmost":1,"present":false,"obsId":"OBS1503894276","howManyStr":"1"}]}'
+  recorded_at: 2026-12-02 03:03:52
+- request:
+    method: GET
+    uri: https://api.ebird.org/v2/product/checklist/view/S89475689
+  response:
+    status: 200
+    headers:
+      cache-control: no-cache, no-store, max-age=0, must-revalidate
+      content-encoding: gzip
+      content-type: application/json;charset=utf-8
+      date: Wed, 02 Dec 2026 03:03:48 GMT
+      expires: '0'
+      pragma: no-cache
+      ratelimit: '"policy";r=459,"burst";r=23'
+      ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
+      strict-transport-security: max-age=31536000 ; includeSubDomains
+      vary:
+      - Accept-Encoding
+      - Origin
+      - Access-Control-Request-Method
+      - Access-Control-Request-Headers
+      x-content-type-options: nosniff
+      x-frame-options: DENY
+      x-xss-protection: '0'
+    body:
+      string: '{"projId":"EBIRD","subId":"S89475689","protocolId":"P20","locId":"L15211376","groupId":"G6835020","allObsReported":false,"creationDt":"2021-06-02
+        10:01","lastEditedDt":"2023-01-19 09:41","obsDt":"2021-05-30 02:51","obsTimeValid":true,"checklistId":"CL23150","numObservers":2,"subnational1Code":"US-WA","submissionMethodCode":"EBIRD_android","submissionMethodVersion":"2.8.1_SDK24","deleteTrack":false,"userDisplayName":"Dave
+        Slager","numSpecies":2,"submissionMethodVersionDisp":"2.8.1","subAux":[{"subId":"S89475689","fieldName":"nocturnal","entryMethodCode":"ebird_nocturnal","auxCode":"1"}],"subAuxAi":[],"projectIds":[],"obs":[{"speciesCode":"flaowl","howManyAtleast":1,"howManyAtmost":1,"comments":"Ho","mediaCounts":{"A":1},"present":false,"obsId":"OBS1173665676","howManyStr":"1"},{"speciesCode":"grhowl","howManyAtleast":1,"howManyAtmost":1,"comments":"Ho","present":false,"obsId":"OBS1173665675","howManyStr":"1"}]}'
+  recorded_at: 2026-12-02 03:03:52
 - request:
     method: GET
     uri: https://api.ebird.org/v2/product/checklist/view/invalid_id
@@ -37,10 +65,10 @@ http_interactions:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
       content-type: application/json
-      date: Sun, 29 Nov 2026 23:03:34 GMT
+      date: Wed, 02 Dec 2026 03:03:48 GMT
       expires: '0'
       pragma: no-cache
-      ratelimit: '"policy";r=497,"burst";r=23'
+      ratelimit: '"policy";r=458,"burst";r=23'
       ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
@@ -54,5 +82,5 @@ http_interactions:
     body:
       string: '{"errors":[{"status":"400 BAD_REQUEST","code":"Pattern","title":"Field
         subId of checklistBySubIdCmd: subId is invalid."}]}'
-  recorded_at: 2026-11-29 23:03:37
+  recorded_at: 2026-12-02 03:03:52
 recorded_with: VCR-vcr/2.1.0
