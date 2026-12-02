@@ -1,6 +1,7 @@
-context("ebirdnotable")
+skip_if_not_installed("vcr")
 
-test_that("ebirdnotable works correctly", {
+vcr::use_cassette("ebirdnotable", {
+  test_that("ebirdnotable works correctly", {
   skip_on_cran()
   
   out <- ebirdnotable(lat=42, lng=-70, max = 40)
@@ -17,7 +18,6 @@ test_that("ebirdnotable works correctly", {
   expect_equal(dim(simpler), c(40,13))
 #   expect_equal(dim(lesssimpler), c(40,24))
   
-  expect_gt(
-    system.time(ebirdnotable(lat=42, lng=-70, max = 10, sleep = 1))[[3]]
-    , 1)
+  expect_gt(system.time(ebirdnotable(lat=42, lng=-70, max = 10, sleep = 1))[[3]], 1)
+  })
 })
