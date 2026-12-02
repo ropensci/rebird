@@ -1,26 +1,24 @@
 {
-  "@context": [
-    "https://doi.org/doi:10.5063/schema/codemeta-2.0",
-    "http://schema.org"
-  ],
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
   "@type": "SoftwareSourceCode",
   "identifier": "rebird",
-  "description": "A programmatic client for the eBird database \n    (<https://ebird.org/home>), including functions for searching for bird \n    observations by geographic location (latitude, longitude), eBird \n    hotspots, location identifiers, by notable sightings, by region, and by \n    taxonomic name.",
+  "description": "A programmatic client for the eBird database (<https://ebird.org/home>), including functions for searching for bird observations by geographic location (latitude, longitude), eBird hotspots, location identifiers, by notable sightings, by region, and by taxonomic name.",
   "name": "rebird: R Client for the eBird Database of Bird Observations",
+  "relatedLink": "https://docs.ropensci.org/rebird/",
   "codeRepository": "https://github.com/ropensci/rebird",
   "issueTracker": "https://github.com/ropensci/rebird/issues",
   "license": "https://spdx.org/licenses/MIT",
-  "version": "1.2.0",
+  "version": "1.4.0",
   "programmingLanguage": {
     "@type": "ComputerLanguage",
     "name": "R",
     "url": "https://r-project.org"
   },
-  "runtimePlatform": "R version 4.0.3 (2020-10-10)",
+  "runtimePlatform": "R version 4.5.3 (2026-03-11 ucrt)",
   "provider": {
     "@id": "https://cran.r-project.org",
     "@type": "Organization",
-    "name": "Central R Archive Network (CRAN)",
+    "name": "Comprehensive R Archive Network (CRAN)",
     "url": "https://cran.r-project.org"
   },
   "author": [
@@ -49,6 +47,39 @@
       "familyName": "Pardo",
       "email": "sebpardo@gmail.com",
       "@id": "https://orcid.org/0000-0002-4147-5796"
+    }
+  ],
+  "contributor": [
+    {
+      "@type": "Person",
+      "givenName": "Guy",
+      "familyName": "Babineau",
+      "email": "guy.babineau@gmail.com"
+    },
+    {
+      "@type": "Person",
+      "givenName": "Marianna",
+      "familyName": "Foos",
+      "email": "marianna.foos@gmail.com"
+    },
+    {
+      "@type": "Person",
+      "givenName": "David",
+      "familyName": "Bradnum",
+      "email": "david.bradnum@gmail.com"
+    },
+    {
+      "@type": "Person",
+      "givenName": "Dave",
+      "familyName": "Slager",
+      "@id": "https://orcid.org/0000-0003-2525-2039"
+    },
+    {
+      "@type": "Person",
+      "givenName": "Richard",
+      "familyName": "Littauer",
+      "email": "richard.littauer@gmail.com",
+      "@id": "https://orcid.org/0000-0001-5428-7535"
     }
   ],
   "maintainer": [
@@ -89,6 +120,7 @@
       "@type": "SoftwareApplication",
       "identifier": "testthat",
       "name": "testthat",
+      "version": ">= 3.0.0",
       "provider": {
         "@id": "https://cran.r-project.org",
         "@type": "Organization",
@@ -108,31 +140,56 @@
         "url": "https://cran.r-project.org"
       },
       "sameAs": "https://CRAN.R-project.org/package=covr"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "vcr",
+      "name": "vcr",
+      "version": ">= 2.0.0",
+      "provider": {
+        "@id": "https://cran.r-project.org",
+        "@type": "Organization",
+        "name": "Comprehensive R Archive Network (CRAN)",
+        "url": "https://cran.r-project.org"
+      },
+      "sameAs": "https://CRAN.R-project.org/package=vcr"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "identifier": "withr",
+      "name": "withr",
+      "provider": {
+        "@id": "https://cran.r-project.org",
+        "@type": "Organization",
+        "name": "Comprehensive R Archive Network (CRAN)",
+        "url": "https://cran.r-project.org"
+      },
+      "sameAs": "https://CRAN.R-project.org/package=withr"
     }
   ],
-  "softwareRequirements": [
-    {
+  "softwareRequirements": {
+    "1": {
       "@type": "SoftwareApplication",
       "identifier": "R",
       "name": "R",
-      "version": ">= 2.10"
+      "version": ">= 3.5"
     },
-    {
+    "2": {
       "@type": "SoftwareApplication",
       "identifier": "methods",
       "name": "methods"
     },
-    {
+    "3": {
       "@type": "SoftwareApplication",
       "identifier": "utils",
       "name": "utils"
     },
-    {
+    "4": {
       "@type": "SoftwareApplication",
       "identifier": "stats",
       "name": "stats"
     },
-    {
+    "5": {
       "@type": "SoftwareApplication",
       "identifier": "httr",
       "name": "httr",
@@ -145,7 +202,7 @@
       },
       "sameAs": "https://CRAN.R-project.org/package=httr"
     },
-    {
+    "6": {
       "@type": "SoftwareApplication",
       "identifier": "jsonlite",
       "name": "jsonlite",
@@ -157,7 +214,7 @@
       },
       "sameAs": "https://CRAN.R-project.org/package=jsonlite"
     },
-    {
+    "7": {
       "@type": "SoftwareApplication",
       "identifier": "dplyr",
       "name": "dplyr",
@@ -169,7 +226,7 @@
       },
       "sameAs": "https://CRAN.R-project.org/package=dplyr"
     },
-    {
+    "8": {
       "@type": "SoftwareApplication",
       "identifier": "assertthat",
       "name": "assertthat",
@@ -180,37 +237,14 @@
         "url": "https://cran.r-project.org"
       },
       "sameAs": "https://CRAN.R-project.org/package=assertthat"
-    }
-  ],
+    },
+    "SystemRequirements": null
+  },
   "applicationCategory": "DataAccess",
   "isPartOf": "https://ropensci.org",
-  "keywords": ["birds", "birding", "ebird", "database", "data", "biology", "observations", "sightings", "ornithology", "rstats", "ebird-api", "r", "ebird-webservices", "spocc", "r-package"],
-  "contIntegration": ["https://github.com/ropensci/rebird/blob/master/.github/workflows/R-CMD-check.yaml", "https://coveralls.io/r/ropensci/rebird"],
-  "releaseNotes": "https://github.com/ropensci/rebird/blob/master/NEWS.md",
-  "readme": "https://github.com/ropensci/rebird/blob/master/README.md",
-  "fileSize": "45165.535KB",
-  "relatedLink": "https://docs.ropensci.org/rebird/",
-  "contributor": [
-    {
-      "@type": "Person",
-      "givenName": "Guy",
-      "familyName": "Babineau",
-      "email": "guy.babineau@gmail.com"
-    },
-    {
-      "@type": "Person",
-      "givenName": "Marianna",
-      "familyName": "Foos",
-      "email": "marianna.foos@gmail.com"
-    },
-    {
-      "@type": "Person",
-      "givenName": "David",
-      "familyName": "Bradnum",
-      "email": "david.bradnum@gmail.com"
-    }
-  ],
-  "copyrightHolder": {},
-  "funder": {},
-  "developmentStatus": "http://www.repostatus.org/#active"
+  "keywords": ["birds", "birding", "ebird", "database", "data", "biology", "observations", "sightings", "ornithology"],
+  "fileSize": "7765.454KB",
+  "releaseNotes": "https://github.com/ropensci/rebird/blob/main/NEWS.md",
+  "contIntegration": ["https://github.com/ropensci/rebird/actions/workflows/R-CMD-check.yaml", "https://app.codecov.io/gh/ropensci/rebird"],
+  "developmentStatus": "https://www.repostatus.org/"
 }
