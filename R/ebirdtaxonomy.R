@@ -46,7 +46,7 @@
 #' }
 #' @author Andy Teucher \email{andy.teucher@@gmail.com},
 #'    Sebastian Pardo \email{sebpardo@@gmail.com}
-#' @references \url{https://ebird.org/}
+#' @references \url{https://ebird.org/home}
 
 ebirdtaxonomy <- function(cat=NULL, locale=NULL, species = NULL, key = NULL, ...){
   cats <- c("domestic", "form", "hybrid", "intergrade", "issf", "slash", "species", "spuh")

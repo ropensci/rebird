@@ -13,7 +13,7 @@
 #' @examples 
 #' species_code("Anhinga anhinga")
 #' @author Sebastian Pardo \email{sebpardo@@gmail.com}
-#' @references \url{https://ebird.org/}
+#' @references \url{https://ebird.org/home}
 
 species_code <- function(sciname = NULL) {
   assertthat::assert_that(is.character(sciname))

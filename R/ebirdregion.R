@@ -56,7 +56,7 @@
 #' ebirdregion('US-OH', max = 10, provisional = TRUE, hotspot = TRUE)
 #' }
 #' @author Rafael Maia \email{rm72@@zips.uakron.edu}
-#' @references \url{https://ebird.org/}
+#' @references \url{https://ebird.org/home}
 
 ebirdregion <-  function(loc, species = NULL, back = NULL, max = NULL, 
   locale = NULL, provisional = FALSE, hotspot = FALSE, simple = TRUE, 

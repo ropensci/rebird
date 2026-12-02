@@ -77,7 +77,7 @@
 #' }
 #' @author Rafael Maia \email{rm72@@zips.uakron.edu},
 #'    Sebastian Pardo \email{sebpardo@@gmail.com}
-#' @references \url{https://ebird.org/}
+#' @references \url{https://ebird.org/home}
 
 ebirdnotable <-  function(lat = NULL, lng = NULL, dist = NULL, locID = NULL, region = NULL, 
   back = NULL, max = NULL, provisional = FALSE, hotspot = FALSE, 

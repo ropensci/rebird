@@ -38,7 +38,7 @@
 #' @author Sebastian Pardo \email{sebpardo@@gmail.com},
 #'    Andy Teucher \email{andy.teucher@@gmail.com},
 #'    Guy Babineau \email{guy.babineau@@gmail.com}
-#' @references \url{https://ebird.org/}
+#' @references \url{https://ebird.org/home}
 
 ebirdregioninfo <- function(loc, format = "full", key = NULL, ...) {
   if (length(loc) > 1) {

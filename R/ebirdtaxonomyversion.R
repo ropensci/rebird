@@ -18,7 +18,7 @@
 #' ebirdtaxonomyversion()
 #' }
 #' @author Jordan Bradford \email{jrdnbradford@gmail.com}
-#' @references \url{https://ebird.org/}
+#' @references \url{https://ebird.org/home}
 ebirdtaxonomyversion <- function(key = NULL, ...) {
   args <- list(fmt = 'json')
 

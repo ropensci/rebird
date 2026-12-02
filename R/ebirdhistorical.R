@@ -68,7 +68,7 @@
 #' ebirdhistorical(loc = 'L196159', date='2019-02-14', fieldSet='full')
 #' }
 #' @author Guy Babineau \email{guy.babineau@@gmail.com}
-#' @references \url{https://ebird.org/}
+#' @references \url{https://ebird.org/home}
 ebirdhistorical <-  function(loc, date, sortKey = 'mrec', categories = 'all', 
   max = 10000, fieldSet='simple', provisional = FALSE, limitToHotspots = FALSE, sleep=0, 
   key=NULL, ...)

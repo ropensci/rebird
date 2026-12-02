@@ -67,7 +67,7 @@
 #' }
 #' @author Andy Teucher \email{andy.teucher@@gmail.com},
 #'    Sebastian Pardo \email{sebpardo@@gmail.com}
-#' @references \url{https://ebird.org/}
+#' @references \url{https://ebird.org/home}
 
 ebirdfreq <- function(loctype, loc, startyear = 1900, 
                       endyear = format(Sys.Date(), "%Y"),

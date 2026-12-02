@@ -34,7 +34,7 @@
 #' ebirdchecklistfeed(loc = "L207391", date = "2020-03-24", max = 10)
 #' }
 #' @author Marianna Foos \email{marianna.foos@@gmail.com}
-#' @references \url{https://ebird.org/}
+#' @references \url{https://ebird.org/home}
 ebirdchecklistfeed <-  function(loc, date, max = 10, sleep = 0, key = NULL, ...)
 {
   historicDate = as.Date(date)

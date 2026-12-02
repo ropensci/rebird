@@ -47,7 +47,7 @@
 #' @examples \dontrun{
 #' ebirdchecklist("S121423354")
 #' }
-#' @references \url{https://ebird.org/}
+#' @references \url{https://ebird.org/home}
 ebirdchecklist <- function(subId, sleep = 0, key = NULL, other = FALSE, ...) {
 
   url <- paste0(ebase(), "product/checklist/view/", subId)

@@ -57,7 +57,7 @@
 #' 
 #' @author Rafael Maia \email{rm72@@zips.uakron.edu},
 #'    Sebastian Pardo \email{sebpardo@@gmail.com}
-#' @references \url{https://ebird.org/}
+#' @references \url{https://ebird.org/home}
 #' @examples \dontrun{
 #' nearestobs('cangoo', 42, -76) # Canada Goose
 #' nearestobs(species_code('branta canadensis'), 42, -76) # Same as above
