@@ -1,4 +1,4 @@
-# rebird 1.4.0
+# rebird 1.3.9009
 
 - Removed `limitToHotspots` argument in `ebirdhistorical()` as API returns an empty response when set to TRUE. 
 - `ebirdregion()` no longer adds a trailing slash to the request URL when `species` is `NULL`, which caused 404 errors (#147).
