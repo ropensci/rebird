@@ -43,7 +43,7 @@ ebirdsubregionlist("subnational2", "US-NY")
 }
 }
 \references{
-\url{https://ebird.org/}
+\url{https://ebird.org/home}
 }
 \author{
 David Bradnum \email{dbradnum@gmail.com}

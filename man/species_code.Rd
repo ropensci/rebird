@@ -22,7 +22,7 @@ Returns the species code for a given scientific name. Uses an internally-stored
 species_code("Anhinga anhinga")
 }
 \references{
-\url{https://ebird.org/}
+\url{https://ebird.org/home}
 }
 \author{
 Sebastian Pardo \email{sebpardo@gmail.com}

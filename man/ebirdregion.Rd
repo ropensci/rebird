@@ -112,7 +112,7 @@ ebirdregion('US-OH', max = 10, provisional = TRUE, hotspot = TRUE)
 }
 }
 \references{
-\url{https://ebird.org/}
+\url{https://ebird.org/home}
 }
 \author{
 Rafael Maia \email{rm72@zips.uakron.edu}

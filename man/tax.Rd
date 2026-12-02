@@ -30,7 +30,7 @@ The taxonomy version is stored in the \code{"version"} attribute
 version available from \code{\link{ebirdtaxonomyversion}}.
 }
 \source{
-\url{https://www.birds.cornell.edu/clementschecklist/introduction/updateindex/october-2025/2026-citation-checklist-downloads/}
+\url{https://www.birds.cornell.edu/clementschecklist/download/}
 }
 \usage{
 tax

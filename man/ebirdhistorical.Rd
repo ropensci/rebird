@@ -128,7 +128,7 @@ ebirdhistorical(loc = 'L196159', date='2019-02-14', fieldSet='full')
 }
 }
 \references{
-\url{https://ebird.org/}
+\url{https://ebird.org/home}
 }
 \author{
 Guy Babineau \email{guy.babineau@gmail.com}

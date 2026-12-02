@@ -39,7 +39,7 @@ inner_join(localSpecies, taxonomy)
 }
 }
 \references{
-\url{https://ebird.org/}
+\url{https://ebird.org/home}
 }
 \author{
 David Bradnum \email{david.bradnum@gmail.com}

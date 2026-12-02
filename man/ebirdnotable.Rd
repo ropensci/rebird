@@ -142,7 +142,7 @@ ebirdnotable(locID = c('L275836','L124345'))
 }
 }
 \references{
-\url{https://ebird.org/}
+\url{https://ebird.org/home}
 }
 \author{
 Rafael Maia \email{rm72@zips.uakron.edu},

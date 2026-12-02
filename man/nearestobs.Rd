@@ -110,7 +110,7 @@ nearestobs(species_code('branta canadensis'), 42, -76, max=10, provisional=TRUE,
 }
 }
 \references{
-\url{https://ebird.org/}
+\url{https://ebird.org/home}
 }
 \author{
 Rafael Maia \email{rm72@zips.uakron.edu},

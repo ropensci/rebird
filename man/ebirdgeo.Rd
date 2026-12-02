@@ -111,7 +111,7 @@ ebirdgeo(species_code('Anas platyrhynchos'), 39, -121, max=5, config=progress())
 }
 }
 \references{
-\url{https://ebird.org/}
+\url{https://ebird.org/home}
 }
 \author{
 Rafael Maia \email{rm72@zips.uakron.edu},

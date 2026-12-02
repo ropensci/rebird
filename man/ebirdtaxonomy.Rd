@@ -73,7 +73,7 @@ ebirdtaxonomy(cat = c("spuh", "slash"))
 }
 }
 \references{
-\url{https://ebird.org/}
+\url{https://ebird.org/home}
 }
 \author{
 Andy Teucher \email{andy.teucher@gmail.com},

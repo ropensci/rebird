@@ -30,7 +30,7 @@ ebirdtaxonomyversion()
 }
 }
 \references{
-\url{https://ebird.org/}
+\url{https://ebird.org/home}
 }
 \author{
 Jordan Bradford \email{jrdnbradford@gmail.com}
