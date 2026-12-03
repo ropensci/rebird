@@ -1,5 +1,6 @@
-# rebird 1.3.9006
+# rebird 1.4.0
 
+- Removed `limitToHotspots` argument in `ebirdhistorical()` as API returns an empty response when set to TRUE. 
 - `ebirdregion()` no longer adds a trailing slash to the request URL when `species` is `NULL`, which caused 404 errors (#147).
 - API requests now use `https://api.ebird.org/v2/` instead of `https://ebird.org/ws2.0/`, avoiding SSL certificate errors on some systems (#148).
 - Added `ebirdtaxonomyversion()` which retrieves data on available taxonomy versions.

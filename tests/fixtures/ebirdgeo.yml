@@ -1,83 +1,62 @@
 http_interactions:
 - request:
-    method: get
+    method: GET
     uri: https://api.ebird.org/v2/data/obs/geo/recent/amegfi?speciesCode=amegfi&lat=42.45&lng=-76.5&dist=50&maxResults=2
-    body:
-      encoding: ''
-      string: ''
-    headers:
-      Accept: application/json, text/xml, application/xml, */*
-      X-eBirdApiToken: <<<redacted>>>
   response:
-    status:
-      status_code: 200
-      category: Success
-      reason: OK
-      message: 'Success: (200) OK'
+    status: 200
     headers:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
-      content-length: '322'
       content-type: application/json;charset=utf-8
-      date: Sat, 09 Mar 2024 06:43:48 GMT
+      date: Wed, 02 Dec 2026 03:03:49 GMT
       expires: '0'
       pragma: no-cache
-      server: Apache
+      ratelimit: '"policy";r=455,"burst";r=23'
+      ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
       - Accept-Encoding
-      - Accept-Encoding,Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+      - Origin
+      - Access-Control-Request-Method
+      - Access-Control-Request-Headers
       x-content-type-options: nosniff
       x-frame-options: DENY
-      x-xss-protection: 1; mode=block
+      x-xss-protection: '0'
     body:
-      encoding: ''
-      file: no
       string: '[{"speciesCode":"amegfi","comName":"American Goldfinch","sciName":"Spinus
-        tristis","locId":"L12963789","locName":"380 Snyder Hill Road Yard","obsDt":"2024-03-08
-        16:01","howMany":1,"lat":42.422177,"lng":-76.438978,"obsValid":true,"obsReviewed":false,"locationPrivate":true,"subId":"S164133162"},{"speciesCode":"amegfi","comName":"American
-        Goldfinch","sciName":"Spinus tristis","locId":"L22710256","locName":"Fall
-        Creek-West Campus loop","obsDt":"2024-03-08 15:31","howMany":7,"lat":42.446819,"lng":-76.495329,"obsValid":true,"obsReviewed":false,"locationPrivate":true,"subId":"S164139574"}]'
-  recorded_at: 2024-03-09 06:47:26 GMT
-  recorded_with: vcr/1.2.2, webmockr/0.9.0
+        tristis","locId":"L1379126","locName":"Sapsucker Woods--Lab Building Area","obsDt":"2026-12-01
+        14:39","howMany":5,"lat":42.4796874,"lng":-76.4509829,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414432739"},{"speciesCode":"amegfi","comName":"American
+        Goldfinch","sciName":"Spinus tristis","locId":"L583661","locName":"Lime Hollow--Nature
+        Center and area W of Gracie Rd.","obsDt":"2026-12-01 13:45","howMany":15,"lat":42.564713,"lng":-76.2541294,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414429672"}]'
+  recorded_at: 2026-12-02 03:03:53
 - request:
-    method: get
+    method: GET
     uri: https://api.ebird.org/v2/data/obs/geo/recent?lat=42.45&lng=-76.5&back=30&maxResults=2&includeProvisional=true&hotspot=true
-    body:
-      encoding: ''
-      string: ''
-    headers:
-      Accept: application/json, text/xml, application/xml, */*
-      X-eBirdApiToken: <<<redacted>>>
   response:
-    status:
-      status_code: 200
-      category: Success
-      reason: OK
-      message: 'Success: (200) OK'
+    status: 200
     headers:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
-      content-length: '286'
       content-type: application/json;charset=utf-8
-      date: Sat, 09 Mar 2024 06:43:48 GMT
+      date: Wed, 02 Dec 2026 03:03:49 GMT
       expires: '0'
       pragma: no-cache
-      server: Apache
+      ratelimit: '"policy";r=454,"burst";r=23'
+      ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
       - Accept-Encoding
-      - Accept-Encoding,Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+      - Origin
+      - Access-Control-Request-Method
+      - Access-Control-Request-Headers
       x-content-type-options: nosniff
       x-frame-options: DENY
-      x-xss-protection: 1; mode=block
+      x-xss-protection: '0'
     body:
-      encoding: ''
-      file: no
-      string: '[{"speciesCode":"haiwoo","comName":"Hairy Woodpecker","sciName":"Dryobates
-        villosus","locId":"L99398","locName":"Ithaca City Cemetery","obsDt":"2024-03-08
-        17:21","howMany":1,"lat":42.4447668,"lng":-76.4912709,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S164140884"},{"speciesCode":"blujay","comName":"Blue
-        Jay","sciName":"Cyanocitta cristata","locId":"L99398","locName":"Ithaca City
-        Cemetery","obsDt":"2024-03-08 17:21","howMany":1,"lat":42.4447668,"lng":-76.4912709,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S164140884"}]'
-  recorded_at: 2024-03-09 06:47:26 GMT
-  recorded_with: vcr/1.2.2, webmockr/0.9.0
+      string: '[{"speciesCode":"rethaw","comName":"Red-tailed Hawk","sciName":"Buteo
+        jamaicensis","locId":"L5706286","locName":"East Lawn Cemetery","obsDt":"2026-12-01
+        16:27","howMany":1,"lat":42.438724,"lng":-76.468395,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414448379"},{"speciesCode":"cangoo","comName":"Canada
+        Goose","sciName":"Branta canadensis","locId":"L99381","locName":"Stewart Park","obsDt":"2026-12-01
+        15:37","howMany":25,"lat":42.460791,"lng":-76.5068525,"obsValid":true,"obsReviewed":false,"locationPrivate":false,"subId":"S414451794"}]'
+  recorded_at: 2026-12-02 03:03:53
+recorded_with: VCR-vcr/2.1.0

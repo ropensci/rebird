@@ -1,7 +1,7 @@
 ---
 title: Introduction to the rebird package
 author: Sebastian Pardo, Rafael Maia
-date: "2021-01-25"
+date: "2026-11-29"
 output: rmarkdown::html_vignette
 vignette: >
     %\VignetteIndexEntry{Introduction to the rebird package}

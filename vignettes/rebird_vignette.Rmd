@@ -1,7 +1,7 @@
 ---
 title: Introduction to the rebird package
 author: Sebastian Pardo, Rafael Maia
-date: "2021-01-25"
+date: "2026-11-29"
 output: rmarkdown::html_vignette
 vignette: >
     %\VignetteIndexEntry{Introduction to the rebird package}
@@ -16,14 +16,14 @@ A programmatic interface to the eBird database. Find out more about eBird at [th
 You can install the stable version from CRAN
 
 
-```r
+``` r
 install.packages("rebird")
 ```
 
 Or the development version from Github
 
 
-```r
+``` r
 install.packages("devtools")
 devtools::install_github("ropensci/rebird")
 ```
@@ -31,7 +31,7 @@ devtools::install_github("ropensci/rebird")
 Then load the package into the R session
 
 
-```r
+``` r
 library("rebird")
 ```
 
@@ -53,7 +53,7 @@ We've made the switch easy by providing the `species_code` function, which conve
 its species code:
 
 
-```r
+``` r
 species_code('sula variegata')
 ```
 
@@ -73,28 +73,31 @@ can be specified directly.
 The eBird taxonomy is internally stored in `rebird` and can be called using
 
 
-```r
+``` r
 rebird::tax
 ```
 
 ```
-## # A tibble: 17,064 × 15
-##    sciName     comName speciesCode category taxonOrder bandingCodes comNameCodes
-##    <chr>       <chr>   <chr>       <chr>         <dbl> <chr>        <chr>       
-##  1 Struthio c… Common… ostric2     species           2 <NA>         COOS        
-##  2 Struthio m… Somali… ostric3     species           7 <NA>         SOOS        
-##  3 Struthio c… Common… y00934      slash             8 <NA>         SOOS,COOS   
-##  4 Rhea ameri… Greate… grerhe1     species          10 <NA>         GRRH        
-##  5 Rhea penna… Lesser… lesrhe2     species          16 <NA>         LERH        
-##  6 Rhea penna… Lesser… lesrhe4     issf             17 <NA>         LERH        
-##  7 Rhea penna… Lesser… lesrhe3     issf             20 <NA>         LERH        
-##  8 Nothocercu… Tawny-… tabtin1     species          22 <NA>         TBTI        
-##  9 Nothocercu… Highla… higtin1     species          23 HITI         <NA>        
-## 10 Nothocercu… Highla… higtin2     issf             24 <NA>         HITI        
-## # ℹ 17,054 more rows
-## # ℹ 8 more variables: sciNameCodes <chr>, order <chr>, familyCode <chr>,
-## #   familyComName <chr>, familySciName <chr>, reportAs <chr>, extinct <lgl>,
-## #   extinctYear <int>
+## # A tibble: 18,631 × 15
+##    sciName comName speciesCode category
+##    <chr>   <chr>   <chr>       <chr>   
+##  1 Struth… Common… ostric2     species 
+##  2 Struth… Somali… ostric3     species 
+##  3 Struth… Common… y00934      slash   
+##  4 Casuar… Southe… soucas1     species 
+##  5 Casuar… Dwarf … dwacas1     species 
+##  6 Casuar… Northe… norcas1     species 
+##  7 Dromai… Emu     emu1        species 
+##  8 Aptery… Southe… sobkiw1     species 
+##  9 Aptery… Southe… sobkiw2     issf    
+## 10 Aptery… Southe… sobkiw3     issf    
+## # ℹ 18,621 more rows
+## # ℹ 11 more variables:
+## #   taxonOrder <dbl>,
+## #   bandingCodes <chr>,
+## #   comNameCodes <chr>,
+## #   sciNameCodes <chr>, order <chr>,
+## #   familyCode <chr>, …
 ```
 
 While the internal taxonomy is kept up to date with each package release, it could
@@ -102,7 +105,7 @@ be outdated if a new taxonomy is made available before the package is updated.
 You can obtain the latest eBird taxonomy by
 
 
-```r
+``` r
 new_tax <- ebirdtaxonomy()
 ```
 
@@ -111,7 +114,7 @@ new_tax <- ebirdtaxonomy()
 Search for bird occurrences by latitude and longitude point
 
 
-```r
+``` r
 ebirdgeo(species = species_code('spinus tristis'), lat = 42, lng = -76)
 ```
 
@@ -120,21 +123,25 @@ ebirdgeo(species = species_code('spinus tristis'), lat = 42, lng = -76)
 ```
 
 ```
-## # A tibble: 31 × 13
-##    speciesCode comName  sciName locId locName obsDt howMany   lat   lng obsValid
-##    <chr>       <chr>    <chr>   <chr> <chr>   <chr>   <int> <dbl> <dbl> <lgl>   
-##  1 amegfi      America… Spinus… L144… Heart … 2024…      10  41.8 -75.8 TRUE    
-##  2 amegfi      America… Spinus… L982… Hazel … 2024…       1  42.1 -76.1 TRUE    
-##  3 amegfi      America… Spinus… L243… 71 Wil… 2024…      12  42.2 -75.9 TRUE    
-##  4 amegfi      America… Spinus… L124… Happy … 2024…       7  42.1 -75.9 TRUE    
-##  5 amegfi      America… Spinus… L197… esther… 2024…       4  42.1 -75.9 TRUE    
-##  6 amegfi      America… Spinus… L299… 184 Sw… 2024…       4  42.2 -76.0 TRUE    
-##  7 amegfi      America… Spinus… L300… 194 Sw… 2024…       6  42.2 -75.9 TRUE    
-##  8 amegfi      America… Spinus… L210… 1099 P… 2024…       2  42.1 -76.0 TRUE    
-##  9 amegfi      America… Spinus… L131… Vestal  2024…       1  42.1 -76.1 TRUE    
-## 10 amegfi      America… Spinus… L447… Bingha… 2024…       2  42.1 -76.0 TRUE    
-## # ℹ 21 more rows
-## # ℹ 3 more variables: obsReviewed <lgl>, locationPrivate <lgl>, subId <chr>
+## # A tibble: 32 × 13
+##    speciesCode comName    sciName locId
+##    <chr>       <chr>      <chr>   <chr>
+##  1 amegfi      American … Spinus… L982…
+##  2 amegfi      American … Spinus… L101…
+##  3 amegfi      American … Spinus… L292…
+##  4 amegfi      American … Spinus… L209…
+##  5 amegfi      American … Spinus… L447…
+##  6 amegfi      American … Spinus… L186…
+##  7 amegfi      American … Spinus… L325…
+##  8 amegfi      American … Spinus… L185…
+##  9 amegfi      American … Spinus… L505…
+## 10 amegfi      American … Spinus… L197…
+## # ℹ 22 more rows
+## # ℹ 9 more variables: locName <chr>,
+## #   obsDt <chr>, howMany <int>,
+## #   lat <dbl>, lng <dbl>,
+## #   obsValid <lgl>, obsReviewed <lgl>,
+## #   locationPrivate <lgl>, subId <chr>
 ```
 
 ## Recent observations at a region
@@ -142,30 +149,30 @@ ebirdgeo(species = species_code('spinus tristis'), lat = 42, lng = -76)
 Search for bird occurrences by region and species name
 
 
-```r
+``` r
 ebirdregion(loc = 'US', species = 'btbwar')
 ```
 
 ```
-## # A tibble: 15 × 13
-##    speciesCode comName sciName locId locName obsDt howMany   lat    lng obsValid
-##    <chr>       <chr>   <chr>   <chr> <chr>   <chr>   <int> <dbl>  <dbl> <lgl>   
-##  1 btbwar      Black-… Setoph… L129… Cave C… 2024…       1  31.9 -109.  TRUE    
-##  2 btbwar      Black-… Setoph… L584… Treasu… 2024…       1  27.8  -80.4 TRUE    
-##  3 btbwar      Black-… Setoph… L300… 11300 … 2024…       1  27.8  -80.4 TRUE    
-##  4 btbwar      Black-… Setoph… L127… Lettuc… 2024…       1  28.1  -82.4 TRUE    
-##  5 btbwar      Black-… Setoph… L195… 1 My H… 2024…       1  27.0  -80.1 TRUE    
-##  6 btbwar      Black-… Setoph… L582… Southe… 2024…       1  25.4  -80.6 TRUE    
-##  7 btbwar      Black-… Setoph… L661… Memori… 2024…       1  29.6  -95.6 TRUE    
-##  8 btbwar      Black-… Setoph… L214… Saxapa… 2024…       1  35.9  -79.3 TRUE    
-##  9 btbwar      Black-… Setoph… L149… Jackso… 2024…       1  30.3  -81.5 TRUE    
-## 10 btbwar      Black-… Setoph… L127… Key We… 2024…       2  24.6  -81.7 TRUE    
-## 11 btbwar      Black-… Setoph… L127… Key La… 2024…       1  25.2  -80.4 TRUE    
-## 12 btbwar      Black-… Setoph… L385… My Yard 2024…       1  25.7  -80.3 TRUE    
-## 13 btbwar      Black-… Setoph… L823… J. N. … 2024…       1  26.5  -82.1 TRUE    
-## 14 btbwar      Black-… Setoph… L682… Univer… 2024…       1  25.7  -80.3 TRUE    
-## 15 btbwar      Black-… Setoph… L130… Castle… 2024…       1  29.6  -81.2 TRUE    
-## # ℹ 3 more variables: obsReviewed <lgl>, locationPrivate <lgl>, subId <chr>
+## # A tibble: 33 × 13
+##    speciesCode comName    sciName locId
+##    <chr>       <chr>      <chr>   <chr>
+##  1 btbwar      Black-thr… Setoph… L113…
+##  2 btbwar      Black-thr… Setoph… L801…
+##  3 btbwar      Black-thr… Setoph… L582…
+##  4 btbwar      Black-thr… Setoph… L423…
+##  5 btbwar      Black-thr… Setoph… L127…
+##  6 btbwar      Black-thr… Setoph… L431…
+##  7 btbwar      Black-thr… Setoph… L142…
+##  8 btbwar      Black-thr… Setoph… L278…
+##  9 btbwar      Black-thr… Setoph… L797…
+## 10 btbwar      Black-thr… Setoph… L502…
+## # ℹ 23 more rows
+## # ℹ 9 more variables: locName <chr>,
+## #   obsDt <chr>, howMany <int>,
+## #   lat <dbl>, lng <dbl>,
+## #   obsValid <lgl>, obsReviewed <lgl>,
+## #   locationPrivate <lgl>, subId <chr>
 ```
 
 
@@ -174,27 +181,31 @@ ebirdregion(loc = 'US', species = 'btbwar')
 Search for bird occurrences by a given hotspot
 
 
-```r
+``` r
 ebirdregion(loc = 'L99381')
 ```
 
 ```
-## # A tibble: 62 × 14
-##    speciesCode comName  sciName locId locName obsDt howMany   lat   lng obsValid
-##    <chr>       <chr>    <chr>   <chr> <chr>   <chr>   <int> <dbl> <dbl> <lgl>   
-##  1 gadwal      Gadwall  Mareca… L993… Stewar… 2024…       6  42.5 -76.5 TRUE    
-##  2 amewig      America… Mareca… L993… Stewar… 2024…       2  42.5 -76.5 TRUE    
-##  3 mallar3     Mallard  Anas p… L993… Stewar… 2024…      25  42.5 -76.5 TRUE    
-##  4 ambduc      America… Anas r… L993… Stewar… 2024…       2  42.5 -76.5 TRUE    
-##  5 commer      Common … Mergus… L993… Stewar… 2024…       6  42.5 -76.5 TRUE    
-##  6 killde      Killdeer Charad… L993… Stewar… 2024…       2  42.5 -76.5 TRUE    
-##  7 ribgul      Ring-bi… Larus … L993… Stewar… 2024…      NA  42.5 -76.5 TRUE    
-##  8 gbbgul      Great B… Larus … L993… Stewar… 2024…      NA  42.5 -76.5 TRUE    
-##  9 doccor      Double-… Nannop… L993… Stewar… 2024…       2  42.5 -76.5 TRUE    
-## 10 amecro      America… Corvus… L993… Stewar… 2024…       4  42.5 -76.5 TRUE    
-## # ℹ 52 more rows
-## # ℹ 4 more variables: obsReviewed <lgl>, locationPrivate <lgl>, subId <chr>,
-## #   exoticCategory <chr>
+## # A tibble: 74 × 14
+##    speciesCode comName    sciName locId
+##    <chr>       <chr>      <chr>   <chr>
+##  1 cangoo      Canada Go… Branta… L993…
+##  2 mallar3     Mallard    Anas p… L993…
+##  3 redhea      Redhead    Aythya… L993…
+##  4 rinduc      Ring-neck… Aythya… L993…
+##  5 gresca      Greater S… Aythya… L993…
+##  6 lessca      Lesser Sc… Aythya… L993…
+##  7 buffle      Bufflehead Buceph… L993…
+##  8 commer      Common Me… Mergus… L993…
+##  9 y00475      American … Fulica… L993…
+## 10 ribgul      Ring-bill… Larus … L993…
+## # ℹ 64 more rows
+## # ℹ 10 more variables: locName <chr>,
+## #   obsDt <chr>, howMany <int>,
+## #   lat <dbl>, lng <dbl>,
+## #   obsValid <lgl>, obsReviewed <lgl>,
+## #   locationPrivate <lgl>,
+## #   subId <chr>, …
 ```
 
 ## Nearest observations of a species
@@ -202,7 +213,7 @@ ebirdregion(loc = 'L99381')
 Search for a species' occurrences near a given latitude and longitude
 
 
-```r
+``` r
 nearestobs(species_code('branta canadensis'), 42, -76)
 ```
 
@@ -211,21 +222,25 @@ nearestobs(species_code('branta canadensis'), 42, -76)
 ```
 
 ```
-## # A tibble: 67 × 13
-##    speciesCode comName  sciName locId locName obsDt howMany   lat   lng obsValid
-##    <chr>       <chr>    <chr>   <chr> <chr>   <chr>   <int> <dbl> <dbl> <lgl>   
-##  1 cangoo      Canada … Branta… L179… "Bingh… 2024…       2  42.1 -75.9 TRUE    
-##  2 cangoo      Canada … Branta… L144… "Heart… 2024…       2  41.8 -75.8 TRUE    
-##  3 cangoo      Canada … Branta… L116… "Lake … 2024…       2  41.8 -75.9 TRUE    
-##  4 cangoo      Canada … Branta… L465… "Bingh… 2024…       8  42.1 -75.9 TRUE    
-##  5 cangoo      Canada … Branta… L300… "Our L… 2024…       2  42.1 -75.9 TRUE    
-##  6 cangoo      Canada … Branta… L145… "Lake … 2024…       2  41.8 -75.8 TRUE    
-##  7 cangoo      Canada … Branta… L204… "McDon… 2024…       4  41.8 -75.9 TRUE    
-##  8 cangoo      Canada … Branta… L936… "Bolan… 2024…       6  42.2 -75.9 TRUE    
-##  9 cangoo      Canada … Branta… L186… "Otsin… 2024…      10  42.1 -75.9 TRUE    
-## 10 cangoo      Canada … Branta… L717… "PA-SQ… 2024…       2  41.9 -75.9 TRUE    
-## # ℹ 57 more rows
-## # ℹ 3 more variables: obsReviewed <lgl>, locationPrivate <lgl>, subId <chr>
+## # A tibble: 23 × 13
+##    speciesCode comName    sciName locId
+##    <chr>       <chr>      <chr>   <chr>
+##  1 cangoo      Canada Go… Branta… L174…
+##  2 cangoo      Canada Go… Branta… L100…
+##  3 cangoo      Canada Go… Branta… L116…
+##  4 cangoo      Canada Go… Branta… L186…
+##  5 cangoo      Canada Go… Branta… L217…
+##  6 cangoo      Canada Go… Branta… L355…
+##  7 cangoo      Canada Go… Branta… L501…
+##  8 cangoo      Canada Go… Branta… L447…
+##  9 cangoo      Canada Go… Branta… L113…
+## 10 cangoo      Canada Go… Branta… L145…
+## # ℹ 13 more rows
+## # ℹ 9 more variables: locName <chr>,
+## #   obsDt <chr>, howMany <int>,
+## #   lat <dbl>, lng <dbl>,
+## #   obsValid <lgl>, obsReviewed <lgl>,
+## #   locationPrivate <lgl>, subId <chr>
 ```
 
 <!--
@@ -234,7 +249,7 @@ nearestobs(species_code('branta canadensis'), 42, -76)
 Obtain historical frequencies of bird occurrences by hotspot or region
 
 
-```r
+``` r
 # ebirdfreq(loctype = 'hotspots', loc = 'L196159')
 ```
 -->
@@ -244,52 +259,69 @@ Obtain historical frequencies of bird occurrences by hotspot or region
 Search for notable sightings at a given latitude and longitude
 
 
-```r
+``` r
 ebirdnotable(lat = 42, lng = -70)
 ```
 
 ```
-## # A tibble: 3,200 × 14
-##    speciesCode comName  sciName locId locName obsDt howMany   lat   lng obsValid
-##    <chr>       <chr>    <chr>   <chr> <chr>   <chr>   <int> <dbl> <dbl> <lgl>   
-##  1 osprey      Osprey   Pandio… L300… 100 Gr… 2024…       1  41.7 -72.6 FALSE   
-##  2 fiespa      Field S… Spizel… L514… Pinnac… 2024…       1  43.1 -72.4 FALSE   
-##  3 chispa      Chippin… Spizel… L586… High S… 2024…       2  42.9 -70.8 FALSE   
-##  4 palwar3     Palm Wa… Setoph… L250… Hampto… 2024…       1  42.9 -70.8 FALSE   
-##  5 bkhgul      Black-h… Chroic… L829… Dowses… 2024…       5  41.6 -70.4 FALSE   
-##  6 rosgoo      Ross's … Anser … L279… Hardar… 2024…       1  42.9 -70.8 FALSE   
-##  7 osprey      Osprey   Pandio… L675… Longme… 2024…       2  42.1 -72.6 FALSE   
-##  8 yebsap      Yellow-… Sphyra… L458… Waldob… 2024…       1  44.1 -69.4 FALSE   
-##  9 yebsap      Yellow-… Sphyra… L458… Waldob… 2024…       1  44.1 -69.4 FALSE   
-## 10 baleag      Bald Ea… Haliae… L226… W Basi… 2024…       1  41.4 -70.8 FALSE   
-## # ℹ 3,190 more rows
-## # ℹ 4 more variables: obsReviewed <lgl>, locationPrivate <lgl>, subId <chr>,
-## #   exoticCategory <chr>
+## # A tibble: 2,821 × 14
+##    speciesCode comName    sciName locId
+##    <chr>       <chr>      <chr>   <chr>
+##  1 laugul      Laughing … Leucop… L801…
+##  2 whiibi      White Ibis Eudoci… L801…
+##  3 chiswi      Chimney S… Chaetu… L983…
+##  4 eurwig      Eurasian … Mareca… L452…
+##  5 eurwig      Eurasian … Mareca… L452…
+##  6 rehwoo      Red-heade… Melane… L801…
+##  7 treswa      Tree Swal… Tachyc… L838…
+##  8 clcspa      Clay-colo… Spizel… L276…
+##  9 clcspa      Clay-colo… Spizel… L276…
+## 10 redhea      Redhead    Aythya… L241…
+## # ℹ 2,811 more rows
+## # ℹ 10 more variables: locName <chr>,
+## #   obsDt <chr>, howMany <int>,
+## #   lat <dbl>, lng <dbl>,
+## #   obsValid <lgl>, obsReviewed <lgl>,
+## #   locationPrivate <lgl>,
+## #   subId <chr>, …
 ```
 
 or a region
 
 
-```r
+``` r
 ebirdnotable(locID = 'US-NY-109')
 ```
 
 ```
-## # A tibble: 84 × 13
-##    speciesCode comName  sciName locId locName obsDt howMany   lat   lng obsValid
-##    <chr>       <chr>    <chr>   <chr> <chr>   <chr>   <int> <dbl> <dbl> <lgl>   
-##  1 veggul1     Herring… Larus … L212… Steven… 2024…       1  42.4 -76.4 FALSE   
-##  2 sancra      Sandhil… Antigo… L212… Steven… 2024…       9  42.4 -76.4 FALSE   
-##  3 sancra      Sandhil… Antigo… L212… Steven… 2024…       9  42.4 -76.4 FALSE   
-##  4 veggul1     Herring… Larus … L212… Steven… 2024…       1  42.4 -76.4 FALSE   
-##  5 veggul1     Herring… Larus … L212… Steven… 2024…       1  42.4 -76.4 FALSE   
-##  6 veggul1     Herring… Larus … L212… Steven… 2024…       1  42.4 -76.4 FALSE   
-##  7 eastow1     Eastern… Pipilo… L117… Ringwo… 2024…       1  42.4 -76.4 FALSE   
-##  8 eastow1     Eastern… Pipilo… L117… Ringwo… 2024…       1  42.4 -76.4 FALSE   
-##  9 eastow1     Eastern… Pipilo… L117… Ringwo… 2024…       1  42.4 -76.4 FALSE   
-## 10 eastow1     Eastern… Pipilo… L117… Ringwo… 2024…       1  42.4 -76.4 FALSE   
-## # ℹ 74 more rows
-## # ℹ 3 more variables: obsReviewed <lgl>, locationPrivate <lgl>, subId <chr>
+## # A tibble: 20 × 13
+##    speciesCode comName    sciName locId
+##    <chr>       <chr>      <chr>   <chr>
+##  1 rehwoo      Red-heade… Melane… L293…
+##  2 x01134      American … Larus … L212…
+##  3 fiespa      Field Spa… Spizel… L353…
+##  4 x01134      American … Larus … L212…
+##  5 x01134      American … Larus … L996…
+##  6 redcro      Red Cross… Loxia … L357…
+##  7 easpho      Eastern P… Sayorn… L798…
+##  8 easpho      Eastern P… Sayorn… L523…
+##  9 x01134      American … Larus … L212…
+## 10 x01134      American … Larus … L212…
+## 11 comyel      Common Ye… Geothl… L266…
+## 12 fiespa      Field Spa… Spizel… L266…
+## 13 chispa      Chipping … Spizel… L431…
+## 14 chispa      Chipping … Spizel… L431…
+## 15 x01134      American … Larus … L212…
+## 16 redcro      Red Cross… Loxia … L123…
+## 17 chispa      Chipping … Spizel… L111…
+## 18 amewoo      American … Scolop… L277…
+## 19 x01134      American … Larus … L212…
+## 20 x01134      American … Larus … L212…
+## # ℹ 9 more variables: locName <chr>,
+## #   obsDt <chr>, howMany <int>,
+## #   lat <dbl>, lng <dbl>,
+## #   obsValid <lgl>, obsReviewed <lgl>,
+## #   locationPrivate <lgl>, subId <chr>
 ```
 
 ## Historic Observations
@@ -297,57 +329,63 @@ ebirdnotable(locID = 'US-NY-109')
 Obtain a list of species reported on a specific date in a given region 
 
 
-```r
+``` r
 ebirdhistorical(loc = 'US-VA-003', date = '2019-02-14',max = 10)
 ```
 
 ```
 ## # A tibble: 10 × 13
-##    speciesCode comName  sciName locId locName obsDt howMany   lat   lng obsValid
-##    <chr>       <chr>    <chr>   <chr> <chr>   <chr>   <int> <dbl> <dbl> <lgl>   
-##  1 cangoo      Canada … Branta… L139… Lickin… 2019…      30  38.1 -78.7 TRUE    
-##  2 mallar3     Mallard  Anas p… L139… Lickin… 2019…       5  38.1 -78.7 TRUE    
-##  3 gnwtea      Green-w… Anas c… L139… Lickin… 2019…       8  38.1 -78.7 TRUE    
-##  4 killde      Killdeer Charad… L139… Lickin… 2019…       1  38.1 -78.7 TRUE    
-##  5 baleag      Bald Ea… Haliae… L139… Lickin… 2019…       1  38.1 -78.7 TRUE    
-##  6 belkin1     Belted … Megace… L139… Lickin… 2019…       1  38.1 -78.7 TRUE    
-##  7 carwre      Carolin… Thryot… L139… Lickin… 2019…       1  38.1 -78.7 TRUE    
-##  8 whtspa      White-t… Zonotr… L139… Lickin… 2019…       2  38.1 -78.7 TRUE    
-##  9 norcar      Norther… Cardin… L139… Lickin… 2019…       1  38.1 -78.7 TRUE    
-## 10 canvas      Canvasb… Aythya… L331… Montic… 2019…      19  38.0 -78.5 TRUE    
-## # ℹ 3 more variables: obsReviewed <lgl>, locationPrivate <lgl>, subId <chr>
+##    speciesCode comName    sciName locId
+##    <chr>       <chr>      <chr>   <chr>
+##  1 cangoo      Canada Go… Branta… L139…
+##  2 mallar3     Mallard    Anas p… L139…
+##  3 gnwtea      Green-win… Anas c… L139…
+##  4 killde      Killdeer   Charad… L139…
+##  5 baleag      Bald Eagle Haliae… L139…
+##  6 belkin1     Belted Ki… Megace… L139…
+##  7 carwre      Carolina … Thryot… L139…
+##  8 whtspa      White-thr… Zonotr… L139…
+##  9 norcar      Northern … Cardin… L139…
+## 10 canvas      Canvasback Aythya… L331…
+## # ℹ 9 more variables: locName <chr>,
+## #   obsDt <chr>, howMany <int>,
+## #   lat <dbl>, lng <dbl>,
+## #   obsValid <lgl>, obsReviewed <lgl>,
+## #   locationPrivate <lgl>, subId <chr>
 ```
 
 or a hotspot
 
 
-```r
+``` r
 ebirdhistorical(loc = 'L196159', date = '2019-02-14', fieldSet = 'full')
 ```
 
 ```
 ## # A tibble: 14 × 27
-##    speciesCode comName  sciName locId locName obsDt howMany   lat   lng obsValid
-##    <chr>       <chr>    <chr>   <chr> <chr>   <chr>   <int> <dbl> <dbl> <lgl>   
-##  1 annhum      Anna's … Calypt… L196… Vancou… 2019…       4  49.3 -123. TRUE    
-##  2 ribgul      Ring-bi… Larus … L196… Vancou… 2019…       4  49.3 -123. TRUE    
-##  3 glwgul      Glaucou… Larus … L196… Vancou… 2019…      29  49.3 -123. TRUE    
-##  4 amecro      America… Corvus… L196… Vancou… 2019…     100  49.3 -123. TRUE    
-##  5 bkcchi      Black-c… Poecil… L196… Vancou… 2019…      16  49.3 -123. TRUE    
-##  6 bushti      Bushtit  Psaltr… L196… Vancou… 2019…      20  49.3 -123. TRUE    
-##  7 pacwre1     Pacific… Troglo… L196… Vancou… 2019…       1  49.3 -123. TRUE    
-##  8 houfin      House F… Haemor… L196… Vancou… 2019…       2  49.3 -123. TRUE    
-##  9 purfin      Purple … Haemor… L196… Vancou… 2019…       3  49.3 -123. TRUE    
-## 10 amegfi      America… Spinus… L196… Vancou… 2019…      15  49.3 -123. TRUE    
-## 11 daejun      Dark-ey… Junco … L196… Vancou… 2019…      37  49.3 -123. TRUE    
-## 12 sonspa      Song Sp… Melosp… L196… Vancou… 2019…      12  49.3 -123. TRUE    
-## 13 spotow      Spotted… Pipilo… L196… Vancou… 2019…       1  49.3 -123. TRUE    
-## 14 rewbla      Red-win… Agelai… L196… Vancou… 2019…       6  49.3 -123. TRUE    
-## # ℹ 17 more variables: obsReviewed <lgl>, locationPrivate <lgl>, subId <chr>,
-## #   subnational2Code <chr>, subnational2Name <chr>, subnational1Code <chr>,
-## #   subnational1Name <chr>, countryCode <chr>, countryName <chr>,
-## #   userDisplayName <chr>, obsId <chr>, checklistId <chr>, presenceNoted <lgl>,
-## #   hasComments <lgl>, firstName <chr>, lastName <chr>, hasRichMedia <lgl>
+##    speciesCode comName    sciName locId
+##    <chr>       <chr>      <chr>   <chr>
+##  1 annhum      Anna's Hu… Calypt… L196…
+##  2 ribgul      Ring-bill… Larus … L196…
+##  3 glwgul      Glaucous-… Larus … L196…
+##  4 amecro      American … Corvus… L196…
+##  5 bkcchi      Black-cap… Poecil… L196…
+##  6 bushti      Bushtit    Psaltr… L196…
+##  7 pacwre1     Pacific W… Nannus… L196…
+##  8 houfin      House Fin… Haemor… L196…
+##  9 purfin      Purple Fi… Haemor… L196…
+## 10 amegfi      American … Spinus… L196…
+## 11 daejun      Dark-eyed… Junco … L196…
+## 12 sonspa      Song Spar… Melosp… L196…
+## 13 spotow      Spotted T… Pipilo… L196…
+## 14 rewbla      Red-winge… Agelai… L196…
+## # ℹ 23 more variables: locName <chr>,
+## #   obsDt <chr>, howMany <int>,
+## #   lat <dbl>, lng <dbl>,
+## #   obsValid <lgl>, obsReviewed <lgl>,
+## #   locationPrivate <lgl>,
+## #   subId <chr>,
+## #   subnational2Code <chr>, …
 ```
 
 ## Information on a given region or hotspot
@@ -355,43 +393,47 @@ ebirdhistorical(loc = 'L196159', date = '2019-02-14', fieldSet = 'full')
 Obtain detailed information on any valid eBird region
 
 
-```r
+``` r
 ebirdregioninfo("CA-BC-GV")
 ```
 
 ```
 ## # A tibble: 1 × 5
-##   region                                     minX  maxX  minY  maxY
-##   <chr>                                     <dbl> <dbl> <dbl> <dbl>
-## 1 Metro Vancouver, British Columbia, Canada -123. -122.  49.0  49.6
+##   region         minX  maxX  minY  maxY
+##   <chr>         <dbl> <dbl> <dbl> <dbl>
+## 1 Metro Vancou… -123. -122.  49.0  49.6
 ```
 
 or hotspot
 
 
-```r
+``` r
 ebirdregioninfo("L196159")
 ```
 
 ```
 ## # A tibble: 1 × 16
-##   locId   name       latitude longitude countryCode countryName subnational1Name
-##   <chr>   <chr>         <dbl>     <dbl> <chr>       <chr>       <chr>           
-## 1 L196159 Vancouver…     49.3     -123. CA          Canada      British Columbia
-## # ℹ 9 more variables: subnational1Code <chr>, subnational2Code <chr>,
-## #   subnational2Name <chr>, isHotspot <lgl>, locName <chr>, lat <dbl>,
-## #   lng <dbl>, hierarchicalName <chr>, locID <chr>
+##   locId   name       latitude longitude
+##   <chr>   <chr>         <dbl>     <dbl>
+## 1 L196159 Vancouver…     49.3     -123.
+## # ℹ 12 more variables:
+## #   countryCode <chr>,
+## #   countryName <chr>,
+## #   subnational1Name <chr>,
+## #   subnational1Code <chr>,
+## #   subnational2Code <chr>,
+## #   subnational2Name <chr>, …
 ```
 
 Obtain a list of eBird species codes for all species recorded in a region
 
 
-```r
+``` r
 ebirdregionspecies("GB-ENG-LND")
 ```
 
 ```
-## # A tibble: 383 × 1
+## # A tibble: 406 × 1
 ##    speciesCode
 ##    <chr>      
 ##  1 wfwduc1    
@@ -402,39 +444,39 @@ ebirdregionspecies("GB-ENG-LND")
 ##  6 rosgoo     
 ##  7 gragoo     
 ##  8 swagoo1    
-##  9 gwfgoo     
-## 10 lwfgoo     
-## # ℹ 373 more rows
+##  9 x00776     
+## 10 gwfgoo     
+## # ℹ 396 more rows
 ```
 
 or a hotspot
 
 
-```r
+``` r
 ebirdregionspecies("L5803024")
 ```
 
 ```
-## # A tibble: 181 × 1
+## # A tibble: 192 × 1
 ##    speciesCode
 ##    <chr>      
 ##  1 gragoo     
 ##  2 gwfgoo     
-##  3 pifgoo     
-##  4 bargoo     
-##  5 cangoo     
-##  6 x00758     
-##  7 mutswa     
-##  8 whoswa     
-##  9 egygoo     
-## 10 comshe     
-## # ℹ 171 more rows
+##  3 tunbeg1    
+##  4 pifgoo     
+##  5 bargoo     
+##  6 cangoo     
+##  7 x00758     
+##  8 mutswa     
+##  9 tunswa     
+## 10 whoswa     
+## # ℹ 182 more rows
 ```
 
 Obtain a list of all subregions within an eBird region
 
 
-```r
+``` r
 ebirdsubregionlist("subnational1","US")
 ```
 
@@ -460,19 +502,23 @@ ebirdsubregionlist("subnational1","US")
 Obtain a list of checklists submitted on a given date at a region or hotspot
 
 
-```r
+``` r
 ebirdchecklistfeed(loc = "L207391", date = "2020-03-24", max = 5)
 ```
 
 ```
 ## # A tibble: 5 × 9
-##   locId   subId  userDisplayName numSpecies obsDt obsTime isoObsDate subID loc  
-##   <chr>   <chr>  <chr>                <int> <chr> <chr>   <chr>      <chr> <chr>
-## 1 L207391 S6617… David Wood              10 24 M… 14:47   2020-03-2… S661… L207…
-## 2 L207391 S6617… Sofia Prado-Ir…         15 24 M… 14:31   2020-03-2… S661… L207…
-## 3 L207391 S6619… Jeffrey Gantz           19 24 M… 13:30   2020-03-2… S661… L207…
-## 4 L207391 S6617… Ann Gurka               21 24 M… 13:00   2020-03-2… S661… L207…
-## 5 L207391 S7098… Barbara Olson           20 24 M… 10:30   2020-03-2… S709… L207…
+##   locId   subId     userDisplayName  
+##   <chr>   <chr>     <chr>            
+## 1 L207391 S66174580 David Wood       
+## 2 L207391 S66173590 Sofia Prado-Irwin
+## 3 L207391 S66194110 Jeffrey Gantz    
+## 4 L207391 S66171158 Ann Gurka        
+## 5 L207391 S70981564 Barbara Olson    
+## # ℹ 6 more variables:
+## #   numSpecies <int>, obsDt <chr>,
+## #   obsTime <chr>, isoObsDate <chr>,
+## #   subID <chr>, loc <chr>
 ```
 
 ## View Checklist
@@ -480,31 +526,31 @@ ebirdchecklistfeed(loc = "L207391", date = "2020-03-24", max = 5)
 Obtain all information on a specific checklist
 
 
-```r
+``` r
 ebirdchecklist("S139153079")
 ```
 
 ```
-## # A tibble: 99 × 24
-##    subId      protocolId locId groupId   durationHrs allObsReported subComments 
-##    <chr>      <chr>      <chr> <chr>           <dbl> <lgl>          <chr>       
-##  1 S139153079 P22        L17   G10310841        11.2 TRUE           "There are …
-##  2 S139153079 P22        L17   G10310841        11.2 TRUE           "There are …
-##  3 S139153079 P22        L17   G10310841        11.2 TRUE           "There are …
-##  4 S139153079 P22        L17   G10310841        11.2 TRUE           "There are …
-##  5 S139153079 P22        L17   G10310841        11.2 TRUE           "There are …
-##  6 S139153079 P22        L17   G10310841        11.2 TRUE           "There are …
-##  7 S139153079 P22        L17   G10310841        11.2 TRUE           "There are …
-##  8 S139153079 P22        L17   G10310841        11.2 TRUE           "There are …
-##  9 S139153079 P22        L17   G10310841        11.2 TRUE           "There are …
-## 10 S139153079 P22        L17   G10310841        11.2 TRUE           "There are …
+## # A tibble: 99 × 25
+##    subId      protocolId locId groupId 
+##    <chr>      <chr>      <chr> <chr>   
+##  1 S139153079 P22        L17   G103108…
+##  2 S139153079 P22        L17   G103108…
+##  3 S139153079 P22        L17   G103108…
+##  4 S139153079 P22        L17   G103108…
+##  5 S139153079 P22        L17   G103108…
+##  6 S139153079 P22        L17   G103108…
+##  7 S139153079 P22        L17   G103108…
+##  8 S139153079 P22        L17   G103108…
+##  9 S139153079 P22        L17   G103108…
+## 10 S139153079 P22        L17   G103108…
 ## # ℹ 89 more rows
-## # ℹ 17 more variables: creationDt <chr>, lastEditedDt <chr>, obsDt <chr>,
-## #   obsTimeValid <lgl>, checklistId <chr>, numObservers <int>,
-## #   effortDistanceKm <dbl>, effortDistanceEnteredUnit <chr>,
-## #   subnational1Code <chr>, userDisplayName <chr>, numSpecies <int>,
-## #   speciesCode <chr>, obsId <chr>, howManyStr <chr>, obsComments <chr>,
-## #   photoCounts <int>, videoCounts <int>
+## # ℹ 21 more variables:
+## #   durationHrs <dbl>,
+## #   allObsReported <lgl>,
+## #   subComments <chr>,
+## #   creationDt <chr>,
+## #   lastEditedDt <chr>, obsDt <chr>, …
 ```
 
 ## Hotspots in a region or nearby coordinates
@@ -512,32 +558,37 @@ ebirdchecklist("S139153079")
 Obtain a list of hotspots within a region
 
 
-```r
+``` r
 ebirdhotspotlist("CA-NS-HL")
 ```
 
 ```
-## # A tibble: 290 × 9
-##    locId     locName   countryCode subnational1Code subnational2Code   lat   lng
-##    <chr>     <chr>     <chr>       <chr>            <chr>            <dbl> <dbl>
-##  1 L2334369  Abraham … CA          CA-NS            CA-NS-HL          45.2 -62.6
-##  2 L7003818  Admiral … CA          CA-NS            CA-NS-HL          44.7 -63.7
-##  3 L1765807  Admiral … CA          CA-NS            CA-NS-HL          44.8 -63.1
-##  4 L12227034 Armdale-… CA          CA-NS            CA-NS-HL          44.6 -63.6
-##  5 L12690538 Armdale-… CA          CA-NS            CA-NS-HL          44.6 -63.6
-##  6 L2390509  Bald Roc… CA          CA-NS            CA-NS-HL          44.5 -63.6
-##  7 L7598385  Bayers L… CA          CA-NS            CA-NS-HL          44.6 -63.7
-##  8 L11019120 Beaver B… CA          CA-NS            CA-NS-HL          44.8 -63.7
-##  9 L1872934  Bedford … CA          CA-NS            CA-NS-HL          44.7 -63.7
-## 10 L12134597 Bedford-… CA          CA-NS            CA-NS-HL          44.7 -63.7
-## # ℹ 280 more rows
-## # ℹ 2 more variables: latestObsDt <chr>, numSpeciesAllTime <int>
+## # A tibble: 313 × 10
+##    locId     locName        countryCode
+##    <chr>     <chr>          <chr>      
+##  1 L2334369  Abraham Lake … CA         
+##  2 L7003818  Admiral Cove … CA         
+##  3 L1765807  Admiral Lake … CA         
+##  4 L12227034 Armdale--Crow… CA         
+##  5 L12690538 Armdale--Hail… CA         
+##  6 L2390509  Bald Rock Rd.  CA         
+##  7 L7598385  Bayers Lake, … CA         
+##  8 L11019120 Beaver Bank Q… CA         
+##  9 L1872934  Bedford Basin  CA         
+## 10 L12134597 Bedford--Andr… CA         
+## # ℹ 303 more rows
+## # ℹ 7 more variables:
+## #   subnational1Code <chr>,
+## #   subnational2Code <chr>, lat <dbl>,
+## #   lng <dbl>, latestObsDt <chr>,
+## #   numSpeciesAllTime <int>,
+## #   numChecklistsAllTime <int>
 ```
 
 or within a radius of up to 50 kilometers, from a given set of coordinates.
 
 
-```r
+``` r
 ebirdhotspotlist(lat = 30, lng = -90, dist = 10)
 ```
 
@@ -546,19 +597,24 @@ ebirdhotspotlist(lat = 30, lng = -90, dist = 10)
 ```
 
 ```
-## # A tibble: 54 × 9
-##    locId    locName    countryCode subnational1Code subnational2Code   lat   lng
-##    <chr>    <chr>      <chr>       <chr>            <chr>            <dbl> <dbl>
-##  1 L6025517 Algiers P… US          US-LA            US-LA-071         30.0 -90.1
-##  2 L3886471 Armstrong… US          US-LA            US-LA-071         30.0 -90.1
-##  3 L727179  Audubon L… US          US-LA            US-LA-071         30.0 -90.0
-##  4 L6665071 BAEA Nest… US          US-LA            US-LA-087         30.0 -90.0
-##  5 L6666949 BAEA Nest… US          US-LA            US-LA-071         29.9 -90.0
-##  6 L2423926 Bayou Bie… US          US-LA            US-LA-071         30.0 -90.0
-##  7 L725034  Bayou Sau… US          US-LA            US-LA-071         30.1 -89.9
-##  8 L727232  Chalmette… US          US-LA            US-LA-087         29.9 -90.0
-##  9 L453412  City Park… US          US-LA            US-LA-071         30.0 -90.1
-## 10 L5229399 City Park… US          US-LA            US-LA-071         30.0 -90.1
-## # ℹ 44 more rows
-## # ℹ 2 more variables: latestObsDt <chr>, numSpeciesAllTime <int>
+## # A tibble: 56 × 10
+##    locId     locName        countryCode
+##    <chr>     <chr>          <chr>      
+##  1 L6025517  Algiers Point  US         
+##  2 L3886471  Armstrong Par… US         
+##  3 L727179   Audubon Louis… US         
+##  4 L6665071  BAEA Nest--Pa… US         
+##  5 L6666949  BAEA Nest--Wa… US         
+##  6 L50491229 Bayou Bienven… US         
+##  7 L2423926  Bayou Bienven… US         
+##  8 L725034   Bayou Sauvage… US         
+##  9 L37730406 Bayou Sauvage… US         
+## 10 L727232   Chalmette Bat… US         
+## # ℹ 46 more rows
+## # ℹ 7 more variables:
+## #   subnational1Code <chr>,
+## #   subnational2Code <chr>, lat <dbl>,
+## #   lng <dbl>, latestObsDt <chr>,
+## #   numSpeciesAllTime <int>,
+## #   numChecklistsAllTime <int>
 ```

@@ -1,36 +1,28 @@
 http_interactions:
 - request:
-    method: get
+    method: GET
     uri: https://api.ebird.org/v2/product/lists/L207391/2020/03/24?maxResults=200
-    body:
-      encoding: ''
-      string: ''
-    headers:
-      Accept: application/json, text/xml, application/xml, */*
-      X-eBirdApiToken: <<<redacted>>>
   response:
-    status:
-      status_code: 200
-      category: Success
-      reason: OK
-      message: 'Success: (200) OK'
+    status: 200
     headers:
-      date: Wed, 17 Jan 2024 06:27:48 GMT
-      server: Apache
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
       content-type: application/json;charset=utf-8
+      date: Wed, 02 Dec 2026 03:03:48 GMT
       expires: '0'
       pragma: no-cache
+      ratelimit: '"policy";r=457,"burst";r=23'
+      ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
-      vary: Accept-Encoding,Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+      vary:
+      - Accept-Encoding
+      - Origin
+      - Access-Control-Request-Method
+      - Access-Control-Request-Headers
       x-content-type-options: nosniff
       x-frame-options: DENY
-      x-xss-protection: 1; mode=block
-      transfer-encoding: chunked
+      x-xss-protection: '0'
     body:
-      encoding: ''
-      file: no
       string: '[{"locId":"L207391","subId":"S66174580","userDisplayName":"David Wood","numSpecies":10,"obsDt":"24
         Mar 2020","obsTime":"14:47","isoObsDate":"2020-03-24 14:47","subID":"S66174580","loc":{"locId":"L207391","name":"Mount
         Auburn Cemetery","latitude":42.371,"longitude":-71.146,"countryCode":"US","countryName":"United
@@ -67,44 +59,33 @@ http_interactions:
         States","subnational1Name":"Massachusetts","subnational1Code":"US-MA","subnational2Code":"US-MA-017","subnational2Name":"Middlesex","isHotspot":true,"locName":"Mount
         Auburn Cemetery","lat":42.371,"lng":-71.146,"hierarchicalName":"Mount Auburn
         Cemetery, Middlesex, Massachusetts, US","locID":"L207391"}}]'
-  recorded_at: 2024-01-17 06:27:49 GMT
-  recorded_with: vcr/1.2.2, webmockr/0.9.0
+  recorded_at: 2026-12-02 03:03:53
 - request:
-    method: get
+    method: GET
     uri: https://api.ebird.org/v2/product/lists/LL207391/2020/03/25?maxResults=10
-    body:
-      encoding: ''
-      string: ''
-    headers:
-      Accept: application/json, text/xml, application/xml, */*
-      X-eBirdApiToken: <<<redacted>>>
   response:
-    status:
-      status_code: 400
-      category: Client error
-      reason: Bad Request
-      message: 'Client error: (400) Bad Request'
+    status: 400
     headers:
-      date: Wed, 17 Jan 2024 06:27:49 GMT
-      server: Apache
       cache-control: no-cache, no-store, max-age=0, must-revalidate
+      content-encoding: gzip
       content-type: application/json
+      date: Wed, 02 Dec 2026 03:03:48 GMT
       expires: '0'
       pragma: no-cache
+      ratelimit: '"policy";r=456,"burst";r=23'
+      ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
-      vary: Accept-Encoding,Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+      vary:
+      - Accept-Encoding
+      - Origin
+      - Access-Control-Request-Method
+      - Access-Control-Request-Headers
       x-content-type-options: nosniff
       x-frame-options: DENY
-      x-xss-protection: 1; mode=block
-      content-encoding: gzip
-      content-length: '211'
-      connection: close
+      x-xss-protection: '0'
     body:
-      encoding: ''
-      file: no
       string: '{"errors":[{"status":"400 BAD_REQUEST","code":"methodInvocation","title":"Field
-        regionCode of recListsCmd: Property regionCode threw exception; nested exception
-        is java.lang.IllegalArgumentException: Unable to find matching region type
-        for LL207391"}]}'
-  recorded_at: 2024-01-17 06:27:49 GMT
-  recorded_with: vcr/1.2.2, webmockr/0.9.0
+        regionCode of recListsCmd: Property ''regionCode'' threw exception: java.lang.IllegalArgumentException:
+        Unable to find matching region type for LL207391"}]}'
+  recorded_at: 2026-12-02 03:03:53
+recorded_with: VCR-vcr/2.1.0

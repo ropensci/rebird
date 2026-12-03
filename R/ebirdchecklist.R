@@ -35,7 +35,7 @@
 #' @return "exoticCategory":  If applicable, exotic species category. This column will be provided
 #'    if there are exotics or introduced species in the query. Return values are "N" for naturalized,
 #'    "P" for provisional, "X" for escapee, and NA for native. For more information see
-#'    \url{support.ebird.org/en/support/solutions/articles/48001218430}.
+#'    \url{https://support.ebird.org/en/support/solutions/articles/48001218430}.
 #' @return "obsComments" observation comments for each taxon
 #' @return "photoCounts" number of photos for each taxon
 #' @return "audioCounts" number of audio files for each taxon
@@ -47,7 +47,7 @@
 #' @examples \dontrun{
 #' ebirdchecklist("S121423354")
 #' }
-#' @references \url{http://ebird.org/}
+#' @references \url{https://ebird.org/home}
 ebirdchecklist <- function(subId, sleep = 0, key = NULL, other = FALSE, ...) {
 
   url <- paste0(ebase(), "product/checklist/view/", subId)
@@ -124,11 +124,16 @@ ebirdchecklist <- function(subId, sleep = 0, key = NULL, other = FALSE, ...) {
   # join to get result df
   out_df <- sub_df
   if (! is.null(subAux_df) && other){
-    out_df <- dplyr::left_join(out_df, subAux_df, by = 'subId')
+    subAux_df$subId <- NULL
+    out_df <- dplyr::bind_cols(out_df, subAux_df)
   }
-  out_df <- dplyr::left_join(out_df, obs_df, by = 'subId')
+  out_df <- dplyr::bind_cols(out_df, obs_df)
   if (! is.null(obsAux_df)){
-    out_df <- dplyr::left_join(out_df, obsAux_df, by = 'obsId')
+    obsAux_df2 <- obsAux_df[rep(1, length(col_is_df)), , drop = FALSE]
+    obsAux_df2[is.na(col_is_df) | !col_is_df, ] <- NA
+    
+    # obsAux only covers some observations, so match on obsId
+    out_df <- dplyr::bind_cols(out_df, obsAux_df2)
   }
   # remove some unneeded columns by default
   if (! other){

@@ -3,7 +3,7 @@
 \docType{data}
 \name{tax}
 \alias{tax}
-\title{2026 edition of the eBird taxonomy (eBird v2026)}
+\title{eBird Taxonomy v2026}
 \format{
 ## `tax`
 A data frame with 18,631 rows and 15 columns:
@@ -19,21 +19,26 @@ A data frame with 18,631 rows and 15 columns:
   \item{order}{Order scientific name}
   \item{familyCode}{Family code}
   \item{familyComName}{Family common name}
-  \item{familySciName}{Common name}
+  \item{familySciName}{Family scientific name}
   \item{reportAs}{Report as taxon}
   \item{extinct}{Extinct}
   \item{extinctYear}{Extinction year}
 }
+
+The taxonomy version is stored in the \code{"version"} attribute
+(e.g. \code{attr(tax, "version")}), and can be compared with the latest
+version available from \code{\link{ebirdtaxonomyversion}}.
 }
 \source{
-<https://www.birds.cornell.edu/clementschecklist/download/>
+\url{https://www.birds.cornell.edu/clementschecklist/download/}
 }
 \usage{
 tax
 }
 \description{
-Clements, J. F., et al. 2026. The eBird/Clements checklist of Birds
-of the World: v2026. Downloaded from
-\url{https://www.birds.cornell.edu/clementschecklist/download/}
+Clements, J. F., P. C. Rasmussen, T. S. Schulenberg, M. J. Iliff, 
+J. A. Gerbracht, D. Lepage, A. Spencer, S. M. Billerman, B. L. Sullivan, 
+M. Smith, and C. L. Wood. 2026. The eBird/Clements checklist of 
+Birds of the World: v2026.
 }
 \keyword{datasets}

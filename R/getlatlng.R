@@ -9,10 +9,10 @@
 #' getlatlng()
 #' }
 #' @author Andy Teucher \email{andy.teucher@@gmail.com}
-#' @references \url{http://ipinfo.io}
+#' @references \url{https://ipinfo.io}
 
 getlatlng <- function() {
-  locs <- jsonlite::fromJSON(content(GET("http://ipinfo.io"), as = "text", encoding = "UTF-8"))
+  locs <- jsonlite::fromJSON(content(GET("https://ipinfo.io"), as = "text", encoding = "UTF-8"))
   warning(paste("As a complete lat/long pair was not provided, your location", 
                 "was determined using your computer's public-facing IP", 
                 "address. This will likely not reflect your physical", 

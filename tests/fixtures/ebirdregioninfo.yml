@@ -1,225 +1,160 @@
 http_interactions:
 - request:
-    method: get
+    method: GET
     uri: https://api.ebird.org/v2/ref/region/info/US?regionNameFormat=full
-    body:
-      encoding: ''
-      string: ''
-    headers:
-      Accept: application/json, text/xml, application/xml, */*
-      X-eBirdApiToken: <<<redacted>>>
   response:
-    status:
-      status_code: 200
-      category: Success
-      reason: OK
-      message: 'Success: (200) OK'
+    status: 200
     headers:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
-      content-length: '161'
       content-type: application/json;charset=utf-8
-      date: Thu, 07 Mar 2024 06:23:02 GMT
+      date: Wed, 02 Dec 2026 03:04:01 GMT
       expires: '0'
       pragma: no-cache
-      server: Apache
+      ratelimit: '"policy";r=433,"burst";r=22'
+      ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
       - Accept-Encoding
-      - Accept-Encoding,Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+      - Origin
+      - Access-Control-Request-Method
+      - Access-Control-Request-Headers
       x-content-type-options: nosniff
       x-frame-options: DENY
-      x-xss-protection: 1; mode=block
+      x-xss-protection: '0'
     body:
-      encoding: ''
-      file: no
       string: '{"bounds":{"minX":-179.150558,"maxX":179.773408,"minY":18.909858,"maxY":71.390685},"result":"United
         States","code":"US","type":"country","longitude":0.31142499999999984,"latitude":45.1502715}'
-  recorded_at: 2024-03-07 06:26:33 GMT
-  recorded_with: vcr/1.2.2, webmockr/0.9.0
+  recorded_at: 2026-12-02 03:04:06
 - request:
-    method: get
+    method: GET
     uri: https://api.ebird.org/v2/ref/hotspot/info/L99381?regionNameFormat=full
-    body:
-      encoding: ''
-      string: ''
-    headers:
-      Accept: application/json, text/xml, application/xml, */*
-      X-eBirdApiToken: <<<redacted>>>
   response:
-    status:
-      status_code: 200
-      category: Success
-      reason: OK
-      message: 'Success: (200) OK'
+    status: 200
     headers:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
-      content-length: '229'
-      content-type: application/json;charset=utf-8
-      date: Thu, 07 Mar 2024 06:23:02 GMT
-      expires: '0'
-      pragma: no-cache
-      server: Apache
-      strict-transport-security: max-age=31536000 ; includeSubDomains
-      vary:
-      - Accept-Encoding
-      - Accept-Encoding,Origin,Access-Control-Request-Method,Access-Control-Request-Headers
-      x-content-type-options: nosniff
-      x-frame-options: DENY
-      x-xss-protection: 1; mode=block
-    body:
-      encoding: ''
-      file: no
-      string: '{"locId":"L99381","name":"Stewart Park","latitude":42.460791,"longitude":-76.5068525,"countryCode":"US","countryName":"United
-        States","subnational1Name":"New York","subnational1Code":"US-NY","subnational2Code":"US-NY-109","subnational2Name":"Tompkins","isHotspot":true,"locName":"Stewart
-        Park","lat":42.460791,"lng":-76.5068525,"hierarchicalName":"Stewart Park,
-        Tompkins, New York, US","locID":"L99381"}'
-  recorded_at: 2024-03-07 06:26:33 GMT
-  recorded_with: vcr/1.2.2, webmockr/0.9.0
-- request:
-    method: get
-    uri: https://api.ebird.org/v2/ref/region/info/foo?regionNameFormat=full
-    body:
-      encoding: ''
-      string: ''
-    headers:
-      Accept: application/json, text/xml, application/xml, */*
-      X-eBirdApiToken: <<<redacted>>>
-  response:
-    status:
-      status_code: 500
-      category: Server error
-      reason: Internal Server Error
-      message: 'Server error: (500) Internal Server Error'
-    headers:
-      cache-control: no-cache, no-store, max-age=0, must-revalidate
-      content-encoding: gzip
-      content-length: '118'
       content-type: application/json
-      date: Thu, 07 Mar 2024 06:23:03 GMT
+      date: Wed, 02 Dec 2026 03:04:02 GMT
       expires: '0'
       pragma: no-cache
-      server: Apache
+      ratelimit: '"policy";r=432,"burst";r=21'
+      ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
       - Accept-Encoding
-      - Accept-Encoding,Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+      - Origin
+      - Access-Control-Request-Method
+      - Access-Control-Request-Headers
       x-content-type-options: nosniff
       x-frame-options: DENY
-      x-xss-protection: 1; mode=block
+      x-xss-protection: '0'
     body:
-      encoding: ''
-      file: no
-      string: '{"errors":[{"status":"500","code":"http.status.500","title":"No message
-        found under code ''foo'' for locale ''en_US''."}]}'
-  recorded_at: 2024-03-07 06:26:33 GMT
-  recorded_with: vcr/1.2.2, webmockr/0.9.0
+      string: '{"locId":"L99381","name":"Stewart Park","latitude":42.460791,"longitude":-76.5068525,"countryCode":"US","countryName":"United
+        States","subnational1Name":"New York","subnational1Code":"US-NY","subnational2Code":"US-NY-109","subnational2Name":"Tompkins","isHotspot":true,"locID":"L99381","locName":"Stewart
+        Park","lat":42.460791,"lng":-76.5068525,"hierarchicalName":"Stewart Park,
+        Tompkins, New York, US"}'
+  recorded_at: 2026-12-02 03:04:06
 - request:
-    method: get
-    uri: https://api.ebird.org/v2/ref/region/info/CA-BC-ZZ?regionNameFormat=full
-    body:
-      encoding: ''
-      string: ''
-    headers:
-      Accept: application/json, text/xml, application/xml, */*
-      X-eBirdApiToken: <<<redacted>>>
+    method: GET
+    uri: https://api.ebird.org/v2/ref/region/info/foo?regionNameFormat=full
   response:
-    status:
-      status_code: 200
-      category: Success
-      reason: OK
-      message: 'Success: (200) OK'
+    status: 500
     headers:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
-      content-length: '141'
-      content-type: application/json;charset=utf-8
-      date: Thu, 07 Mar 2024 06:23:03 GMT
+      content-type: application/json
+      date: Wed, 02 Dec 2026 03:04:02 GMT
       expires: '0'
       pragma: no-cache
-      server: Apache
+      ratelimit: '"policy";r=431,"burst";r=21'
+      ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
       - Accept-Encoding
-      - Accept-Encoding,Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+      - Origin
+      - Access-Control-Request-Method
+      - Access-Control-Request-Headers
       x-content-type-options: nosniff
       x-frame-options: DENY
-      x-xss-protection: 1; mode=block
+      x-xss-protection: '0'
     body:
-      encoding: ''
-      file: no
+      string: '{"errors":[{"status":"500","code":"http.status.500","title":"Internal
+        Server Error"}]}'
+  recorded_at: 2026-12-02 03:04:06
+- request:
+    method: GET
+    uri: https://api.ebird.org/v2/ref/region/info/CA-BC-ZZ?regionNameFormat=full
+  response:
+    status: 200
+    headers:
+      cache-control: no-cache, no-store, max-age=0, must-revalidate
+      content-encoding: gzip
+      content-type: application/json;charset=utf-8
+      date: Wed, 02 Dec 2026 03:04:02 GMT
+      expires: '0'
+      pragma: no-cache
+      ratelimit: '"policy";r=430,"burst";r=21'
+      ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
+      strict-transport-security: max-age=31536000 ; includeSubDomains
+      vary:
+      - Accept-Encoding
+      - Origin
+      - Access-Control-Request-Method
+      - Access-Control-Request-Headers
+      x-content-type-options: nosniff
+      x-frame-options: DENY
+      x-xss-protection: '0'
+    body:
       string: '{"code":"CA-BC-ZZ","type":"subnational2","parent":{"result":"British
         Columbia, Canada","code":"CA-BC","type":"subnational1","parent":{"result":"Canada","code":"CA","type":"country","longitude":0.0,"latitude":0.0},"longitude":0.0,"latitude":0.0},"longitude":0.0,"latitude":0.0}'
-  recorded_at: 2024-03-07 06:26:33 GMT
-  recorded_with: vcr/1.2.2, webmockr/0.9.0
+  recorded_at: 2026-12-02 03:04:06
 - request:
-    method: get
+    method: GET
     uri: https://api.ebird.org/v2/ref/region/info/US?regionNameFormat=full
-    body:
-      encoding: ''
-      string: ''
-    headers:
-      Accept: application/json, text/xml, application/xml, */*
-      X-eBirdApiToken: foo
   response:
-    status:
-      status_code: 403
-      category: Client error
-      reason: Forbidden
-      message: 'Client error: (403) Forbidden'
+    status: 403
     headers:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-length: '0'
-      date: Thu, 07 Mar 2024 06:23:03 GMT
+      date: Wed, 02 Dec 2026 03:04:02 GMT
       expires: '0'
       pragma: no-cache
-      server: Apache
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
       - Accept-Encoding
-      - Accept-Encoding,Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+      - Origin
+      - Access-Control-Request-Method
+      - Access-Control-Request-Headers
       x-content-type-options: nosniff
       x-frame-options: DENY
-      x-xss-protection: 1; mode=block
+      x-xss-protection: '0'
     body:
-      encoding: ''
-      file: no
-      string: ''
-  recorded_at: 2024-03-07 06:26:33 GMT
-  recorded_with: vcr/1.2.2, webmockr/0.9.0
+      raw_gzip: eJwBAAD//wAAAAE=
+  recorded_at: 2026-12-02 03:04:06
 - request:
-    method: get
+    method: GET
     uri: https://api.ebird.org/v2/ref/hotspot/info/L00000?regionNameFormat=full
-    body:
-      encoding: ''
-      string: ''
-    headers:
-      Accept: application/json, text/xml, application/xml, */*
-      X-eBirdApiToken: <<<redacted>>>
   response:
-    status:
-      status_code: 410
-      category: Client error
-      reason: Gone
-      message: 'Client error: (410) Gone'
+    status: 200
     headers:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-length: '0'
-      date: Thu, 07 Mar 2024 06:23:03 GMT
+      date: Wed, 02 Dec 2026 03:04:02 GMT
       expires: '0'
       pragma: no-cache
-      server: Apache
+      ratelimit: '"policy";r=429,"burst";r=21'
+      ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
       - Accept-Encoding
-      - Accept-Encoding,Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+      - Origin
+      - Access-Control-Request-Method
+      - Access-Control-Request-Headers
       x-content-type-options: nosniff
       x-frame-options: DENY
-      x-xss-protection: 1; mode=block
+      x-xss-protection: '0'
     body:
-      encoding: ''
-      file: no
-      string: ''
-  recorded_at: 2024-03-07 06:26:33 GMT
-  recorded_with: vcr/1.2.2, webmockr/0.9.0
+      raw_gzip: eJwBAAD//wAAAAE=
+  recorded_at: 2026-12-02 03:04:06
+recorded_with: VCR-vcr/2.1.0

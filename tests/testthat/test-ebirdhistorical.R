@@ -1,3 +1,5 @@
+skip_if_not_installed("vcr")
+
 vcr::use_cassette("ebirdhistorical", {
   test_that("ebirdhistorical works correctly", {
     out <- ebirdhistorical(loc = 'US-VA-003', date = '2017-03-19', max = 2)
@@ -29,8 +31,12 @@ vcr::use_cassette("ebirdhistorical", {
     expect_equal(nrow(out8), length(unique(out8$speciesCode)))
     expect_equal(out7, out8[,colnames(out7)])
 
-    out10 <- ebirdhistorical(loc = 'US-VA-003', date = '2017-03-19', limitToHotspots = TRUE, max = 2)
-    expect_equal(nrow(out10), 2)
+    # limitToHotspots is disabled: warns and returns unfiltered results
+    expect_warning(
+      out10 <- ebirdhistorical(loc = 'US-VA-003', date = '2017-03-19', limitToHotspots = TRUE, max = 2),
+      "currently disabled"
+    )
+    expect_equal(out10, out)
     
   })
   

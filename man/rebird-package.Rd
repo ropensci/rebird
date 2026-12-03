@@ -22,6 +22,7 @@ Useful links:
 
 Authors:
 \itemize{
+  \item Sebastian Pardo \email{sebpardo@gmail.com} (\href{https://orcid.org/0000-0002-4147-5796}{ORCID})
   \item Rafael Maia \email{rm72@zips.uakron.edu}
   \item Scott Chamberlain \email{myrmecocystus@gmail.com} (\href{https://orcid.org/0000-0003-1444-9135}{ORCID})
   \item Andy Teucher \email{andy.teucher@gmail.com}
@@ -33,6 +34,7 @@ Other contributors:
   \item Marianna Foos \email{marianna.foos@gmail.com} [contributor]
   \item David Bradnum \email{david.bradnum@gmail.com} [contributor]
   \item Dave Slager (\href{https://orcid.org/0000-0003-2525-2039}{ORCID}) [contributor]
+  \item Richard Littauer \email{richard.littauer@gmail.com} (\href{https://orcid.org/0000-0001-5428-7535}{ORCID}) [contributor]
 }
 
 }

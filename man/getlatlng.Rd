@@ -19,7 +19,7 @@ getlatlng()
 }
 }
 \references{
-\url{http://ipinfo.io}
+\url{https://ipinfo.io}
 }
 \author{
 Andy Teucher \email{andy.teucher@gmail.com}

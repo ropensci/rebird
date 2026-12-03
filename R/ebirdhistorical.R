@@ -19,7 +19,7 @@
 #'     or a subset of sighting fields. The default is simple.
 #' @param provisional Should flagged records that have not been reviewed
 #'    be included? 
-#' @param limitToHotspots Should results be limited to sightings at birding hotspots?
+#' @param limitToHotspots Currently disabled. Should results be limited to sightings at birding hotspots?
 #'    The default is FALSE.
 #' @param sleep Time (in seconds) before function sends API call. The defaults is
 #'    zero. Set this to a higher number if you are using this function in a loop with
@@ -46,7 +46,7 @@
 #' @return "exoticCategory":  If applicable, exotic species category. This column will be provided
 #'    if there are exotics or introduced species in the query. Return values are "N" for naturalized,
 #'    "P" for provisional, "X" for escapee, and NA for native. For more information see
-#'    \url{support.ebird.org/en/support/solutions/articles/48001218430}.
+#'    \url{https://support.ebird.org/en/support/solutions/articles/48001218430}.
 #' @return "subnational2Code": county code (returned if simple=FALSE)
 #' @return "subnational2Name": county name (returned if simple=FALSE)
 #' @return "subnational1Code": state/province ISO code (returned if simple=FALSE)
@@ -68,7 +68,7 @@
 #' ebirdhistorical(loc = 'L196159', date='2019-02-14', fieldSet='full')
 #' }
 #' @author Guy Babineau \email{guy.babineau@@gmail.com}
-#' @references \url{http://ebird.org/}
+#' @references \url{https://ebird.org/home}
 ebirdhistorical <-  function(loc, date, sortKey = 'mrec', categories = 'all', 
   max = 10000, fieldSet='simple', provisional = FALSE, limitToHotspots = FALSE, sleep=0, 
   key=NULL, ...)
@@ -92,7 +92,12 @@ ebirdhistorical <-  function(loc, date, sortKey = 'mrec', categories = 'all',
   if(categories != 'all') {
     args$cat=categories
   }
-  if (limitToHotspots) args$hotspot <- 'true'
+  # if (limitToHotspots) args$hotspot <- 'true'
+  if (limitToHotspots) {
+    warning("'limitToHotspots' is currently disabled because the eBird API ",
+            "returns no results when filtering by hotspot; returning all sightings.",
+            call. = FALSE)
+  }
 
   ebird_GET(url, args, key = key, ...)
 }

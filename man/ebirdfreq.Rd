@@ -90,7 +90,7 @@ ebirdfreq("hotspots", "L196159", long=FALSE)
 }
 }
 \references{
-\url{http://ebird.org/}
+\url{https://ebird.org/home}
 }
 \author{
 Andy Teucher \email{andy.teucher@gmail.com},

@@ -75,7 +75,7 @@ ebirdhotspotlist("CA-NS-HL", config = verbose())
 }
 }
 \references{
-\url{http://ebird.org/}
+\url{https://ebird.org/home}
 }
 \author{
 Sebastian Pardo \email{sebpardo@gmail.com},

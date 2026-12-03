@@ -43,7 +43,7 @@ or a subset of sighting fields. The default is simple.}
 \item{provisional}{Should flagged records that have not been reviewed
 be included?}
 
-\item{limitToHotspots}{Should results be limited to sightings at birding hotspots?
+\item{limitToHotspots}{Currently disabled. Should results be limited to sightings at birding hotspots?
 The default is FALSE.}
 
 \item{sleep}{Time (in seconds) before function sends API call. The defaults is
@@ -84,7 +84,10 @@ A data.frame containing the collected information:
 
 "subID": submission ID
 
-"exoticCategory": exotic species category
+"exoticCategory":  If applicable, exotic species category. This column will be provided
+   if there are exotics or introduced species in the query. Return values are "N" for naturalized,
+   "P" for provisional, "X" for escapee, and NA for native. For more information see
+   \url{https://support.ebird.org/en/support/solutions/articles/48001218430}.
 
 "subnational2Code": county code (returned if simple=FALSE)
 
@@ -125,7 +128,7 @@ ebirdhistorical(loc = 'L196159', date='2019-02-14', fieldSet='full')
 }
 }
 \references{
-\url{http://ebird.org/}
+\url{https://ebird.org/home}
 }
 \author{
 Guy Babineau \email{guy.babineau@gmail.com}

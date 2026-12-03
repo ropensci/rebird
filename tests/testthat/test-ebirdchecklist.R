@@ -1,3 +1,5 @@
+skip_if_not_installed("vcr")
+
 vcr::use_cassette("ebirdchecklist", {
   test_that("ebirdchecklist succeeds reproducibly", {
 
@@ -8,6 +10,9 @@ vcr::use_cassette("ebirdchecklist", {
 
     # Works with breeding code
     expect_true('ON' %in% out1$auxCode)
+    # breeding code belongs only to the House Sparrow observation
+    expect_equal(sum(out1$auxCode == "ON", na.rm = TRUE), 1)
+    expect_equal(out1$speciesCode[which(out1$auxCode == "ON")], "houspa")
 
     expect_is(out1, "data.frame")
     expect_true(nrow(out1) == 6)

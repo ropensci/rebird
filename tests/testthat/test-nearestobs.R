@@ -1,3 +1,5 @@
+skip_if_not_installed("vcr")
+
 vcr::use_cassette("nearestobs", {
   test_that("nearestobs works correctly", {
     

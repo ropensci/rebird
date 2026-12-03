@@ -1,3 +1,5 @@
+skip_if_not_installed("vcr")
+
 vcr::use_cassette("ebirdregionspecies", {
   test_that("ebirdregionspecies works correctly", {
     country <- ebirdregionspecies("HM")

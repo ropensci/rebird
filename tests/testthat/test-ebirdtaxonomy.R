@@ -1,3 +1,5 @@
+skip_if_not_installed("vcr")
+
 vcr::use_cassette("ebirdtaxonomy", {
   test_that("ebirdtaxonomy works correctly", {
     out <- ebirdtaxonomy("domestic", species = c('btbwar', 'mallar2', 'gragoo1'))

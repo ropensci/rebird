@@ -63,7 +63,10 @@ A 'tibble' 'data.frame' containing checklist information:
 
 "howManyStr" number of individuals reported for each taxon
 
-"exoticCategory" exotic species categories for each taxon
+"exoticCategory":  If applicable, exotic species category. This column will be provided
+   if there are exotics or introduced species in the query. Return values are "N" for naturalized,
+   "P" for provisional, "X" for escapee, and NA for native. For more information see
+   \url{https://support.ebird.org/en/support/solutions/articles/48001218430}.
 
 "obsComments" observation comments for each taxon
 
@@ -84,5 +87,5 @@ ebirdchecklist("S121423354")
 }
 }
 \references{
-\url{http://ebird.org/}
+\url{https://ebird.org/home}
 }

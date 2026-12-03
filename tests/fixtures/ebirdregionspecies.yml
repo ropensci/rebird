@@ -1,112 +1,80 @@
 http_interactions:
 - request:
-    method: get
+    method: GET
     uri: https://api.ebird.org/v2/product/spplist/HM
-    body:
-      encoding: ''
-      string: ''
-    headers:
-      Accept: application/json, text/xml, application/xml, */*
-      X-eBirdApiToken: <<<redacted>>>
   response:
-    status:
-      status_code: 200
-      category: Success
-      reason: OK
-      message: 'Success: (200) OK'
+    status: 200
     headers:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
-      content-length: '210'
       content-type: application/json;charset=utf-8
-      date: Fri, 08 Mar 2024 06:49:47 GMT
+      date: Wed, 02 Dec 2026 03:04:02 GMT
       expires: '0'
       pragma: no-cache
-      server: Apache
+      ratelimit: '"policy";r=428,"burst";r=20'
+      ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
       - Accept-Encoding
-      - Accept-Encoding,Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+      - Origin
+      - Access-Control-Request-Method
+      - Access-Control-Request-Headers
       x-content-type-options: nosniff
       x-frame-options: DENY
-      x-xss-protection: 1; mode=block
+      x-xss-protection: '0'
     body:
-      encoding: ''
-      file: no
-      string: '["blfshe1","brnsku3","sopsku1","kelgul","antter1","kinpen1","genpen1","chipen2","macpen1","rocpen1","royalb2","wanalb1","antalb1","wanalb5","sooalb1","limalb1","yenalb3","gyhalb","bkbalb","wispet","gybstp1","bbspet1","angpet1","norgip1","souful1","antpet1","cappet","kerpet2","grwpet3","soppet1","whhpet1","motpet","blupet1","brbpri1","dovpri1","slbpri1","fulpri1","grapet","whcpet1","codpet1","sgdpet1","heisha1"]'
-  recorded_at: 2024-03-08 06:53:22 GMT
-  recorded_with: vcr/1.2.2, webmockr/0.9.0
+      string: '["blfshe1","brnsku3","sopsku1","kelgul","antter1","kinpen1","genpen1","chipen2","macpen1","rocpen3","royalb2","wanalb1","antalb1","wanalb5","sooalb1","limalb1","yenalb3","gyhalb","bkbalb","wispet","gybstp1","bbspet1","angpet1","norgip1","souful1","antpet1","cappet","kerpet2","grwpet3","soppet1","whhpet1","motpet","blupet1","brbpri1","dovpri1","slbpri1","fulpri1","grapet","whcpet1","codpet1","sgdpet1","impcor6"]'
+  recorded_at: 2026-12-02 03:04:06
 - request:
-    method: get
+    method: GET
     uri: https://api.ebird.org/v2/product/spplist/SH-SH
-    body:
-      encoding: ''
-      string: ''
-    headers:
-      Accept: application/json, text/xml, application/xml, */*
-      X-eBirdApiToken: <<<redacted>>>
   response:
-    status:
-      status_code: 200
-      category: Success
-      reason: OK
-      message: 'Success: (200) OK'
+    status: 200
     headers:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
-      content-length: '200'
       content-type: application/json;charset=utf-8
-      date: Fri, 08 Mar 2024 06:49:48 GMT
+      date: Wed, 02 Dec 2026 03:04:02 GMT
       expires: '0'
       pragma: no-cache
-      server: Apache
+      ratelimit: '"policy";r=427,"burst";r=20'
+      ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
       - Accept-Encoding
-      - Accept-Encoding,Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+      - Origin
+      - Access-Control-Request-Method
+      - Access-Control-Request-Headers
       x-content-type-options: nosniff
       x-frame-options: DENY
-      x-xss-protection: 1; mode=block
+      x-xss-protection: '0'
     body:
-      encoding: ''
-      file: no
-      string: '["musduc","rinphe1","chukar","rocpig","zebdov","commoo3","purgal2","sthplo1","lotjae","fragul","whiter","brnnod","blknod","sooter1","arcter","whttro","rebtro","jacpen1","lcspet","barpet","souful1","cappet","bulpet","corshe","greshe","sooshe","refboo","brnboo","masboo","categr1","commyn","redfod1","javspa","comwax","yelcan1"]'
-  recorded_at: 2024-03-08 06:53:22 GMT
-  recorded_with: vcr/1.2.2, webmockr/0.9.0
+      string: '["musduc","rinphe1","chukar","rocpig","zebdov","commoo3","purgal2","sthplo1","uplsan","lotjae","parjae","pomjae","fragul","whiter3","brnnod","blknod","sooter1","arcter","whttro","rebtro","rettro","jacpen1","wispet","wfspet","wbspet1","lcspet","barpet","souful1","cappet","bulpet","spepet1","corshe1","greshe","sooshe","asifri1","refboo","brnboo","masboo","categr1","commyn","redfod1","javspa","comwax","yelcan1"]'
+  recorded_at: 2026-12-02 03:04:07
 - request:
-    method: get
+    method: GET
     uri: https://api.ebird.org/v2/product/spplist/L2549512
-    body:
-      encoding: ''
-      string: ''
-    headers:
-      Accept: application/json, text/xml, application/xml, */*
-      X-eBirdApiToken: <<<redacted>>>
   response:
-    status:
-      status_code: 200
-      category: Success
-      reason: OK
-      message: 'Success: (200) OK'
+    status: 200
     headers:
       cache-control: no-cache, no-store, max-age=0, must-revalidate
       content-encoding: gzip
-      content-length: '211'
       content-type: application/json;charset=utf-8
-      date: Fri, 08 Mar 2024 06:49:48 GMT
+      date: Wed, 02 Dec 2026 03:04:02 GMT
       expires: '0'
       pragma: no-cache
-      server: Apache
+      ratelimit: '"policy";r=426,"burst";r=19'
+      ratelimit-policy: '"policy";q=500;w=3600,"burst";q=25;w=5'
       strict-transport-security: max-age=31536000 ; includeSubDomains
       vary:
       - Accept-Encoding
-      - Accept-Encoding,Origin,Access-Control-Request-Method,Access-Control-Request-Headers
+      - Origin
+      - Access-Control-Request-Method
+      - Access-Control-Request-Headers
       x-content-type-options: nosniff
       x-frame-options: DENY
-      x-xss-protection: 1; mode=block
+      x-xss-protection: '0'
     body:
-      encoding: ''
-      file: no
-      string: '["pabduc1","x00458","brnsku3","kelgul","antter1","kinpen1","adepen1","genpen1","chipen2","macpen1","roypen1","rocpen1","royalb2","wanalb1","antalb1","sooalb1","limalb1","gyhalb","whcalb1","bkbalb","wispet","angpet1","norgip1","souful1","cappet","kerpet2","soppet1","whhpet1","motpet","dovpri1","slbpri1","whcpet1","sooshe","grecor","macsha1","eursta","sonthr1","eurbla","lesred1"]'
-  recorded_at: 2024-03-08 06:53:22 GMT
-  recorded_with: vcr/1.2.2, webmockr/0.9.0
+      string: '["pabduc1","x00458","brnsku3","kelgul","antter1","kinpen1","adepen1","genpen1","chipen2","roypen1","rocpen3","royalb2","wanalb1","antalb1","sooalb1","limalb1","gyhalb","whcalb1","bkbalb","wispet","bbspet1","angpet1","norgip1","souful1","cappet","kerpet2","soppet1","whhpet1","motpet","blupet1","faipri1","dovpri1","slbpri1","grapet","whcpet1","sooshe","litshe4","grecor","impcor6","whfher1","eursta","sonthr1","eurbla","redpol1"]'
+  recorded_at: 2026-12-02 03:04:07
+recorded_with: VCR-vcr/2.1.0
